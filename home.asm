@@ -8,7 +8,7 @@
 .INCLUDE "home/screen_tiles.asm"
 .INCLUDE "home/joy.asm"
 .INCLUDE "home/draw_tiles.asm"
-.INCBIN  "home/home_0_1.bin"
+.INCLUDE "home/draw_screen.asm"
 .INCLUDE "home/random.asm"
 .INCLUDE "home/audio_queue.asm"
 .INCBIN  "home/home_1.bin"
