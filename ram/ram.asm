@@ -21,6 +21,7 @@
 	zbankswitch_index       = $11
 	zbankswitch_a           = $17
 	zbankswitch_x           = $18
+	zirq_pointer            = $1D
 	zthread_flag            = $21
 	zthread_timer           = $25
 	zthread_lo              = $29
@@ -43,6 +44,8 @@
 	ztiles_address          = $83
 	ztiles_ppu_address      = $85
 	ztiles_size             = $87
+	ztiles_size_rate        = $88
+	ztotal_tiles_size       = $89
 	ztiles_bank             = $8A
 	zaudio_queue            = $B0
 	zplayback_flag          = $C0
@@ -80,12 +83,16 @@
 	zrandom_4               = $E2
 	znmi_wait               = $F2
 	znmi_frame              = $F3
+	zirq_flag               = $F4
 	znametable_arrangement  = $FB
 	zppu_ctrl               = $FC
 	zppu_mask               = $FD
+	
+	oam_hi_addr = 2
 
 	astack                       = $100
 	abackground_palette_original = $360
+	airq_index                   = $676
 	ademo_play_flag              = $67D
 	ademo_play_timer             = $67E
 	ademo_play_index             = $67F
