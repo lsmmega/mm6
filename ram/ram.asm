@@ -40,7 +40,7 @@
 	zlast_bank_data_1       = $4A
 	zlast_bank_data_2       = $4B
 	zlast_bank_select       = $4C
-	ztiles_poioter          = $81
+	ztiles_pointer          = $81
 	ztiles_address          = $83
 	ztiles_ppu_address      = $85
 	ztiles_size             = $87
