@@ -1,184 +1,139 @@
 NMI:
-	.ORG $C000
+	PHA
+	PHX
+	PHY
+	LDA z:znmi_wait
+	BEQ @no_halt
+	LDA z:zppu_mask
+	BNE @rendering
+	JMP @halt
 
-label_9
-	PHA
-label_10
-	TXA
-	PHA
-	TYA
-	PHA
-	LDA $F2
-	BEQ label_1
-	LDA $FD
-	BNE label_2
-	JMP label_3
-label_2
-	JMP label_4
-label_1
-	LDA $FC
-	AND #$78
+@rendering:
+	JMP @rendering_jmp
+
+@no_halt:
+	LDA z:zppu_ctrl
+	AND #~(all_nametable | draw_vertical | nmi_enable)
 	STA PPU_CTRL
 	LDA #$00
 	STA PPU_MASK
-	LDA $FB
-	STA $A000
+	LDA z:znametable_arrangement
+	STA nametable_arrangement
 	LDA #$00
 	STA PPU_OAM_ADDR
-	LDA #$02
+	LDA #oam_hi_addr
 	STA OAM_DMA
-	LDA $60
-	BNE label_5
-	LDA $47
-	BNE label_6
-	LDA $46
-	BNE label_7
-	JSR $C79C
-	JMP label_8
-label_7
-	JSR $C69E
-label_6
-	JSR $C6D7
-label_5
-	JSR $C7DE
-label_8
+	LDA z:zdraw_screen_flag
+	BNE @draw_screen
+	LDA z:zscreen_tiles
+	BNE @screen_tiles
+	LDA z:zfade_in_out_flag
+	BNE @fade_in_out
+	JSR _draw_tiles
+	JMP @no_update
+
+@fade_in_out:
+	JSR _fade_in_out
+
+@screen_tiles:
+	JSR _screen_tiles
+
+@draw_screen:
+	JSR _draw_screen
+
+@no_update:
 	LDA PPU_STATUS
-	LDA $F7
+	LDA z:zscreen_xcoord
 	CLC
-	ADC $069D
-	STA $06A7
+	ADC ascreen_xcoord_offset
+	STA acurrent_screen_xcoord
 	STA PPU_SCROLL
-	LDA $57
-	STA $06A8
-	LDA $F9
+	LDA z:zscreen
+	STA acurrent_screen
+	LDA z:zscreen_ycoord
 	CLC
-	ADC $069C
+	ADC ascreen_ycoord_offset
 	STA PPU_SCROLL
-	LDA $0677
-	STA $0676
-	LDA $0672
-	STA label_9
-	STA label_10
-	LDY $F4
-	STA $E000,Y
-	LDA $FD
-	AND #$F9
+	LDA astart_irq_index
+	STA airq_index
+	LDA airq_scanline
+	STA irq_latch
+	STA irq_reload
+	LDY z:zirq_flag
+	STA irq_disable, Y
+	LDA z:zppu_mask
+	AND #~(background_leftmost_enable | sprites_leftmost_enable)
 	STA PPU_MASK
-	LDA $FA
-	AND #$01
+	LDA z:zscreen_horizontal_flag
+	AND #nametable_top_right
 	ASL
-	ORA $FC
-	ORA $F8
+	ORA z:zppu_ctrl
+	ORA z:zscreen_vertical_flag
 	STA PPU_CTRL
-	INC $F3
+	INC z:znmi_frame
 	LDX #$03
-label_12
-	LDA $21,X
+
+@loop:
+	LDA z:zthread_flag, X
 	CMP #$01
-	BNE label_11
-	DEC $25,X
-	BNE label_11
+	BNE @nz
+	DEC z:zthread_timer, X
+	BNE @nz
 	LDA #$04
-	STA $21,X
-label_11
+	STA z:zthread_flag, X
+
+@nz:
 	DEX
-	BPL label_12
+	BPL @loop
 	LDA #$88
-	STA $F2
-	JSR $C711
-label_3
-	LDA $F4
-	BEQ label_13
-	LDA $0672
+	STA z:znmi_wait
+	JSR _joy
+
+@halt:
+	LDA z:zirq_flag
+	BEQ @disable_1
+	LDA airq_scanline
 	CMP #$70
-	BCC label_14
-label_13
-	JSR $C8C1
-label_14
-	JSR $C88D
-	PLA
-	TAY
-	PLA
-	TAX
+	BCC @l70
+
+@disable_1:
+	JSR _audio_bankswitch
+
+@l70:
+	JSR _random
+	PLY
+	PLX
 	PLA
 	RTI
-label_4
-	LDA $F4
-	BEQ label_15
-	LDA $0677
-	STA $0676
-	LDA $0672
-	STA label_9
-	STA label_10
-	LDY $F4
-	STA $E000,Y
+
+@rendering_jmp:
+	LDA z:zirq_flag
+	BEQ @disable_2
+	LDA astart_irq_index
+	STA airq_index
+	LDA airq_scanline
+	STA irq_latch
+	STA irq_reload
+	LDY z:zirq_flag
+	STA irq_disable, Y
 	LDA PPU_STATUS
-	LDA $F7
+	LDA z:zscreen_xcoord
 	CLC
-	ADC $069D
-	STA $06A7
+	ADC ascreen_xcoord_offset
+	STA acurrent_screen_xcoord
 	STA PPU_SCROLL
-	LDA $57
-	STA $06A8
-	LDA $F9
+	LDA z:zscreen
+	STA acurrent_screen
+	LDA z:zscreen_ycoord
 	CLC
-	ADC $069C
+	ADC ascreen_ycoord_offset
 	STA PPU_SCROLL
-label_15
-	LDA $FA
-	AND #$01
+
+@disable_2:
+	LDA z:zscreen_horizontal_flag
+	AND #nametable_top_right
 	ASL
-label_18
-	ORA $FC
-	ORA $F8
+	ORA z:zppu_ctrl
+	ORA z:zscreen_vertical_flag
 	STA PPU_CTRL
-	JMP label_3
-	LDA $0676
-	ASL
-	TAX
-	LDA label_16,X
-	STA $1D
-	LDA label_17,X
-	STA $1E
-	JMP ($001D)
-label_16
-	.HEX 67
-label_17
-	CMP ($8C,X)
-	CMP ($AB,X)
-	CMP ($DB,X)
-	CMP ($FB,X)
-	CMP ($18,X)
-	.HEX C2
-	AND #$C2
-	.HEX 3A
-	.HEX C2
-	CLI
-	.HEX C2
-	.HEX 7A
-	.HEX C2
-	TAY
-	.HEX C2
-	LDX $D7C2,Y
-	.HEX C2
-	BEQ $C0F4
-	.HEX FF
-	.HEX C2
-	.HEX 1B
-	.HEX C3
-	BEQ label_18
-	.HEX 37
-	.HEX C3
-	CLV
-	.HEX C3
-	CLV
-	.HEX C3
-	CLD
-	.HEX C3
-	.HEX 53
-	CPY $75
-	CPY $8F
-	CPY $A3
-	CPY $B2
-	CPY $F2
-	CPY $48
+	JMP @halt

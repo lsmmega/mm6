@@ -40,6 +40,7 @@
 	zlast_bank_data_1                            = $4A
 	zlast_bank_data_2                            = $4B
 	zlast_bank_select                            = $4C
+	zscreen                                      = $57
 	zdraw_vertical_process_2                     = $5B
 	zdraw_screen_upper_ppu_address               = $5C
 	zdraw_screen_ppu_attibutes                   = $5E
@@ -90,6 +91,10 @@
 	znmi_wait                                    = $F2
 	znmi_frame                                   = $F3
 	zirq_flag                                    = $F4
+	zscreen_xcoord                               = $F7
+	zscreen_vertical_flag                        = $F8
+	zscreen_ycoord                               = $F9
+	zscreen_horizontal_flag                      = $FA
 	znametable_arrangement                       = $FB
 	zppu_ctrl                                    = $FC
 	zppu_mask                                    = $FD
@@ -99,10 +104,16 @@
 	astack                       = $100
 	adraw_screen_attributes      = $300
 	abackground_palette_original = $360
+	airq_scanline                = $672
 	airq_index                   = $676
+	astart_irq_index             = $677
 	ademo_play_flag              = $67D
 	ademo_play_timer             = $67E
 	ademo_play_index             = $67F
+	ascreen_ycoord_offset        = $69C
+	ascreen_xcoord_offset        = $69D
+	acurrent_screen_xcoord       = $6A7
+	acurrent_screen              = $6A8
 	achannel_instrument          = $700
 	astats_adsr_state            = $704
 	ainvert_vibrato              = $708
