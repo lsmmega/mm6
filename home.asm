@@ -2,7 +2,7 @@
 .INCLUDE "constants/button.asm"
 .INCLUDE "macros/stack.asm"
 .INCLUDE "home/nmi.asm"
-.INCBIN  "home/home_0_0_0.bin"
+.INCLUDE "home/irq.asm"
 .INCLUDE "home/checksum.asm"
 .INCBIN  "home/home_0_0_1_0.bin"
 .INCLUDE "home/fade_in_out.asm"
