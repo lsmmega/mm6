@@ -32,6 +32,4 @@
 .INCBIN  "home/home_5.bin"
 .INCLUDE "home/checksum_8.asm"
 .INCBIN  "home/home_6.bin"
-;.INCLUDE "home/irq.asm"
-;.INCLUDE "home/nmi.asm"
 ;.INCLUDE "home/vectors.asm"
