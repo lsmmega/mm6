@@ -1,0 +1,1 @@
+	.BYTE $FF, $FF, $FF

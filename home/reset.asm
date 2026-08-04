@@ -1,4 +1,4 @@
-reset:
+RESET:
 	SEI
 	CLD
 	LDA #$00
@@ -45,7 +45,7 @@ reset:
 	STA $700, X
 	DEX
 	BNE @loop_4
-	LDA #$01
+	LDA #nametable_top_right
 	STA z:znametable_arrangement
 	STA nametable_arrangement
 	LDY #$05

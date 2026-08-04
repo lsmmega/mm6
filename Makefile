@@ -38,7 +38,8 @@ home := \
 	home.asm \
 	constants/* \
 	ram/* \
-	home/*
+	home/* \
+	home/unused/*
 
 miscellaneous := \
 	miscellaneous.asm \
