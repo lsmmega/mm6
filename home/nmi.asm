@@ -1,4 +1,4 @@
-NMI:
+nmi:
 	PHA
 	PHX
 	PHY

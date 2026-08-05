@@ -37,7 +37,7 @@ _irq_jump:
 	.WORD _irq_wily_machine_6
 	.WORD _irq_metonger_z
 
-IRQ:
+irq:
 	PHA
 	PHX
 	PHY

@@ -1,4 +1,4 @@
-RESET:
+reset:
 	SEI
 	CLD
 	LDA #$00
