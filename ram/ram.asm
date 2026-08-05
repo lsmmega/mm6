@@ -105,7 +105,7 @@
 	astack                       = $100
 	adraw_screen_attributes      = $300
 	abackground_palette_original = $360
-	aobject_id                   = $3A0
+	aobject_pointer              = $3A0
 	aobject_flag                 = $3BD
 	aobject_ycoord               = $4CB
 	airq_ycoord_speed_fraction_1 = $5B1

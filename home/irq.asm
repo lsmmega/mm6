@@ -448,7 +448,7 @@ _irq_centaur_1:
 	LDX #$15
 
 @loop:
-	LDA aobject_id, X
+	LDA aobject_pointer, X
 	CMP #objects_water
 	BNE @not_water
 	LDA airq_screen_coord_2
@@ -570,7 +570,7 @@ _irq_metonger_z:
 	LDA airq_screen_coord_2
 	STA PPU_SCROLL
 	STA PPU_SCROLL
-	LDA aobject_id + $08
+	LDA aobject_pointer + $08
 	BEQ @skip
 	LDA z:znmi_frame
 	AND #%00000011
