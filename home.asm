@@ -5,6 +5,8 @@
 .INCLUDE "home/irq.asm"
 .INCLUDE "home/checksum.asm"
 .INCBIN  "home/home_0_0_1_0.bin"
+.INCLUDE "home/clean_thread_flag.asm"
+.INCBIN  "home/home_0_0_1_1.bin"
 .INCLUDE "home/fade_in_out.asm"
 .INCLUDE "home/screen_tiles.asm"
 .INCLUDE "home/joy.asm"
