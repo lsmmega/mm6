@@ -645,7 +645,7 @@ objects_wily_machine_6_phase_3_ai:
 
 .SEGMENT "BANK3A"
 .INCBIN  "58/58_0_0.bin"
-.INCLUDE "engine/addz0809addr.asm"
+.INCLUDE "engine/load_enemies.asm"
 .INCLUDE "stages/objects_set.asm"
 .INCBIN  "58/58_0_1.bin"
 .INCLUDE "ai/objects_ai_pointers.asm"

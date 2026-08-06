@@ -452,10 +452,10 @@ _irq_centaur_1:
 	CMP #objects_water
 	BNE @not_water
 	LDA airq_screen_coord_2
-	STA aobject_ycoord, X
-	LDA aobject_flag
+	STA aobject_ycoord_low, X
+	LDA aobject_flag + 6
 	ORA #y_flip
-	STA aobject_flag
+	STA aobject_flag + 6
 
 @not_water:
 	DEX
