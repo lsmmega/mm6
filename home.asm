@@ -16,6 +16,7 @@
 .INCBIN  "home/home_1.bin"
 .INCLUDE "home/tiles_pointer.asm"
 .INCLUDE "home/init_screen.asm"
+.INCLUDE "home/load_palette.asm"
 .INCBIN  "home/home_2.bin"
 .INCLUDE "home/load_bankswitch.asm"
 .INCLUDE "home/bankswitch.asm"

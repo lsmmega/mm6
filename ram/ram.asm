@@ -129,6 +129,7 @@
 	aconveyor_speed              = $69B
 	ascreen_ycoord_offset        = $69C
 	ascreen_xcoord_offset        = $69D
+	apalette_bank_select         = $6A0
 	acurrent_screen_xcoord       = $6A7
 	acurrent_screen              = $6A8
 	achannel_instrument          = $700
