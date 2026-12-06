@@ -12,7 +12,7 @@ _checksum:
 	BNE @fail
 	DEX
 	BPL @loop_1
-	BMI _boot
+	BMI _mainrun
 
 @fail:
 	LDA #$00
@@ -25,5 +25,3 @@ _checksum:
 @checksum:
 	.BYTE $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 	.BYTE $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
-
-_boot:
