@@ -10,7 +10,7 @@ _fade_in_out:
 	LDY #$20
 
 @loop:
-	LDA abackground_palette_original, X
+	LDA acurrent_background_palette, X
 	SEC
 	SBC z:zfade_in_out_rate
 	BPL @not_black

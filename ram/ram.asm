@@ -112,7 +112,8 @@
 
 	astack                       = $100
 	adraw_screen_attributes      = $300
-	abackground_palette_original = $360
+	acurrent_background_palette  = $360
+	abackground_palette_set      = $380
 	aobject_pointer              = $3A0
 	aobject_flag                 = $3B7
 	aobject_index                = $3FC
@@ -145,6 +146,7 @@
 	apalette_bank_select         = $6A0
 	acurrent_screen_xcoord       = $6A7
 	acurrent_screen              = $6A8
+	aopening_subtitle_timer      = $6AC
 	achannel_instrument          = $700
 	astats_adsr_state            = $704
 	ainvert_vibrato              = $708

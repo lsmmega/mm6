@@ -25,7 +25,7 @@ _load_palette:
 	BEQ @not_black_set
 	STA z:z00
 	LDA #black
-	STA abackground_palette_original, X
+	STA acurrent_background_palette, X
 	INX
 	LDA z:z00
 
@@ -36,7 +36,7 @@ _load_palette:
 
 @not_set_end:
 	AND #%00111111
-	STA abackground_palette_original, X
+	STA acurrent_background_palette, X
 	INX
 	INY
 	BNE @loop
