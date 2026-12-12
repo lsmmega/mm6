@@ -19,7 +19,6 @@
 .INCLUDE "home/init_screen.asm"
 .INCLUDE "home/load_palette.asm"
 .INCBIN  "home/home_2.bin"
-.INCLUDE "home/load_bankswitch.asm"
 .INCLUDE "home/bankswitch.asm"
 .INCBIN  "home/home_3_0_0.bin"
 .INCLUDE "home/find_gfx.asm"

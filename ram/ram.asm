@@ -19,6 +19,8 @@
 .ENDENUM
 
 	zbankswitch_index                            = $11
+	zfunction_a                                  = $15
+	zfunction_x                                  = $16
 	zbankswitch_a                                = $17
 	zbankswitch_x                                = $18
 	zirq_pointer                                 = $1D

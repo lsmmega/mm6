@@ -2,8 +2,7 @@ rom_obj := \
 	header.o \
 	main.o \
 	miscellaneous.o \
-	sprites.o \
-	stages.o
+	sprites.o
 
 cfg := \
 	mm6.cfg
@@ -161,9 +160,6 @@ miscellaneous.o: $(miscellaneous)
 
 sprites.o: $(sprites)
 	ca65 sprites.asm
-
-stages.o: $(stages)
-	ca65 stages.asm
 
 clean:
 	$(RM) $(rom_obj) \

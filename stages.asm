@@ -1,8 +1,6 @@
 	.FEATURE FORCE_RANGE
 .SEGMENT "BANK26"
-.INCLUDE "constants/objects.asm"
 .INCLUDE "constants/tsa.asm"
-.INCLUDE "ram/ram.asm"
 .INCLUDE "stages/x1/x1_mapset.asm"
 .INCLUDE "stages/x2/x2_mapset.asm"
 .INCLUDE "stages/x3/x3_mapset.asm"
@@ -644,6 +642,8 @@ objects_wily_machine_6_phase_3_ai:
 .INCLUDE "unused/unused_73fb0.asm"
 
 .SEGMENT "BANK3A"
+
+_function_pointer:
 .INCBIN  "58/58_0_0.bin"
 .INCLUDE "engine/load_enemies.asm"
 .INCLUDE "stages/objects_set.asm"
