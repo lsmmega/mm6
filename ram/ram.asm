@@ -164,3 +164,5 @@
 	achannel_handle              = $77C
 	ascreen_ppu_address          = $780
 	adraw_screen_tiles           = $7B0
+	agfx_queue                   = $7F0
+	agfx_queue_index             = $7F8

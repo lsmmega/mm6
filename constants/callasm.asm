@@ -1,6 +1,6 @@
 .ENUM
 	callasm_3eccb1
-	callasm_3ec905
+	callasm_tiles_update
 	callasm_3b90e2
 	callasm_3ed4bb
 	callasm_3b90fc

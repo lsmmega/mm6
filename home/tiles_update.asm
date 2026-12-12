@@ -1,4 +1,54 @@
-_tiles_pointer:
+_callasm_tiles_update:
+@no_tiles_update:
+	JSR _thread_wait
+
+@loop:
+	LDA agfx_queue_index
+	AND #%00000111
+	STA agfx_queue_index
+	CMP agfx_queue_index + 1
+	BEQ @no_tiles_update
+	TAX
+	LDA agfx_queue, X
+	JSR _find_tiles_pointer
+	JSR _calc_tiles_pointer
+	LDX agfx_queue_index
+	LDA #$00
+	STA agfx_queue, X
+	INC agfx_queue_index
+	JMP @loop
+
+_calc_tiles_pointer:
+@loop:
+	LDA #$00
+	STA z:ztotal_tiles_size
+
+@no_tiles_update:
+	JSR _thread_wait
+	LDA z:ztotal_tiles_size
+	BEQ @no_tiles_update
+	CLC
+	ADC z:ztiles_ppu_address
+	STA z:ztiles_ppu_address
+	LDA #$00
+	ADC z:ztiles_ppu_address + 1
+	STA z:ztiles_ppu_address + 1
+	LDA z:ztotal_tiles_size
+	CLC
+	ADC z:ztiles_address
+	STA z:ztiles_address
+	LDA #$00
+	ADC z:ztiles_address + 1
+	STA z:ztiles_address + 1
+	LDA z:ztiles_size
+	SEC
+	SBC z:ztiles_size_rate
+	STA z:ztiles_size
+	BNE @loop
+	STA z:ztiles_address + 1
+	RTS
+
+_find_tiles_pointer:
 	LDY #$00
 	STY z:ztiles_pointer + 1
 	ASL

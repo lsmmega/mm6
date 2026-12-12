@@ -7,7 +7,7 @@ _mainrun:
 	STA z:zppu_mask
 	CLI
 	thread_call callasm_3eccb1
-	thread_call callasm_3ec905
+	thread_call callasm_tiles_update
 
 _mainrun_loop:
 	stack_pointers $FF
@@ -159,7 +159,7 @@ thread_call_stack_pointers_index_table:
 
 thread_call_hi_jumptable:
 	.HIBYTES $CCB1
-	.HIBYTES $C905
+	.HIBYTES _callasm_tiles_update
 	.HIBYTES $90E2
 	.HIBYTES $D4BB
 	.HIBYTES $90FC
@@ -188,7 +188,7 @@ thread_call_hi_jumptable:
 
 thread_call_lo_jumptable:
 	.LOBYTES $CCB1
-	.LOBYTES $C905
+	.LOBYTES _callasm_tiles_update
 	.LOBYTES $90E2
 	.LOBYTES $D4BB
 	.LOBYTES $90FC
@@ -217,7 +217,7 @@ thread_call_lo_jumptable:
 
 thread_call_bank_table:
 	.BYTE $3E
-	.BYTE $3E
+	.BYTE <.BANK (_callasm_tiles_update)
 	.BYTE $3B
 	.BYTE $3E
 	.BYTE $3B
