@@ -63,6 +63,8 @@
 	ztiles_size_rate                             = $88
 	ztotal_tiles_size                            = $89
 	ztiles_bank                                  = $8A
+	zsprites_pointer                             = $8C
+	zcharge_shot_timer                           = $9B
 	zaudio_queue                                 = $B0
 	zplayback_flag                               = $C0
 	zaudio_C1                                    = $C1
@@ -114,9 +116,13 @@
 	adraw_screen_attributes      = $300
 	acurrent_background_palette  = $360
 	abackground_palette_set      = $380
-	aobject_pointer              = $3A0
+	aobject_id                   = $3A0
 	aobject_flag                 = $3B7
 	aobject_index                = $3FC
+	aobject_hi_pointer           = $413
+	aobject_lo_pointer           = $42A
+	aobject_bank                 = $441
+	aobject_frameset_bank        = $458
 	aobject_xcoord_high          = $46F
 	aobject_ycoord_high          = $4B4
 	aobject_ycoord_low           = $4CB

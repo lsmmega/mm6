@@ -40,7 +40,7 @@ _load_enemies:
 	LDA #$FF
 	STA aobject_index, X
 	LDA #$00
-	STA aobject_pointer, X
+	STA aobject_id, X
 	STA aobject_flag, X
 	STA aobject_ycoord_high, X
 	STA aobject_xcoord_high, X
