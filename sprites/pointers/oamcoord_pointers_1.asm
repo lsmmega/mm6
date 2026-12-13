@@ -1,5 +1,4 @@
-;oamcoord pointers
-;lo
+oamcoord_lo_pointers:
 	.LOBYTES oamcoord_000
 	.LOBYTES oamcoord_001
 	.LOBYTES oamcoord_002
@@ -257,7 +256,7 @@
 	.LOBYTES oamcoord_0fe
 	.LOBYTES oamcoord_0ff
 
-;hi
+oamcoord_hi_pointers:
 	.HIBYTES oamcoord_000
 	.HIBYTES oamcoord_001
 	.HIBYTES oamcoord_002

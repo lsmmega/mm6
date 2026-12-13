@@ -64,6 +64,7 @@
 	ztotal_tiles_size                            = $89
 	ztiles_bank                                  = $8A
 	zsprites_pointer                             = $8C
+	zoam_attributes                              = $8D
 	zcharge_shot_timer                           = $9B
 	zaudio_queue                                 = $B0
 	zplayback_flag                               = $C0
@@ -109,10 +110,16 @@
 	znametable_arrangement                       = $FB
 	zppu_ctrl                                    = $FC
 	zppu_mask                                    = $FD
-	
-	oam_hi_addr = 2
 
 	astack                       = $100
+
+;oam
+	oam_hi_addr     = 2
+	aoam_y          = oam_hi_addr << 8 + 0
+	aoam_tiles      = oam_hi_addr << 8 + 1
+	aoam_attributes = oam_hi_addr << 8 + 2
+	aoam_x          = oam_hi_addr << 8 + 3
+
 	adraw_screen_attributes      = $300
 	acurrent_background_palette  = $360
 	abackground_palette_set      = $380
@@ -124,8 +131,16 @@
 	aobject_bank                 = $441
 	aobject_frameset_bank        = $458
 	aobject_xcoord_high          = $46F
+	aobject_xcoord_low           = $486
+	aobject_xcoord_fraction      = $49D
 	aobject_ycoord_high          = $4B4
 	aobject_ycoord_low           = $4CB
+	aobject_ycoord_fraction      = $4E2
+	aobject_frameset_length      = $4F9
+	aobject_frameset_process     = $510
+	aobject_frameset_hi_pointer  = $527
+	aobject_frameset_lo_pointer  = $53E
+	aobject_frameset_timer       = $555
 	airq_ycoord_speed_fraction_1 = $5B1
 	airq_ycoord_speed_1          = $5C8
 	airq_ycoord_speed_fraction_2 = $5DF
@@ -174,5 +189,6 @@
 	achannel_handle              = $77C
 	ascreen_ppu_address          = $780
 	adraw_screen_tiles           = $7B0
+	asprites_object_id_ram_index = $7D9
 	agfx_queue                   = $7F0
 	agfx_queue_index             = $7F8

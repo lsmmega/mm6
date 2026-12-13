@@ -1,5 +1,4 @@
 .SEGMENT "BANK20"
-.INCLUDE "constants/oam.asm"
 .INCLUDE "sprites/pointers/oam_sprites_pointers_1.asm"
 .INCLUDE "sprites/pointers/oamcoord_pointers_1.asm"
 .INCLUDE "sprites/pointers/oam_frameset_pointers_1.asm"

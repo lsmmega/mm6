@@ -23,5 +23,6 @@
 .INCLUDE "palettes/palettes_set_1.asm"
 .INCLUDE "stages/unused/unused_6f89f.asm"
 
+.INCLUDE "sprites.asm"
 .INCLUDE "stages.asm"
 .INCLUDE "home.asm"

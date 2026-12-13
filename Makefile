@@ -1,8 +1,7 @@
 rom_obj := \
 	header.o \
 	main.o \
-	miscellaneous.o \
-	sprites.o
+	miscellaneous.o
 
 cfg := \
 	mm6.cfg
@@ -157,9 +156,6 @@ main.o: $(audio) $(gfx) $(home)
 
 miscellaneous.o: $(miscellaneous)
 	ca65 miscellaneous.asm
-
-sprites.o: $(sprites)
-	ca65 sprites.asm
 
 clean:
 	$(RM) $(rom_obj) \

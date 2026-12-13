@@ -1,5 +1,4 @@
-;oam sprites pointers
-;lo
+oam_sprites_lower_lo_pointers:
 	.LOBYTES oam_sprites_0000
 	.LOBYTES oam_sprites_0001
 	.LOBYTES oam_sprites_0002
@@ -256,6 +255,8 @@
 	.LOBYTES oam_sprites_00fd
 	.LOBYTES oam_sprites_00fe
 	.LOBYTES oam_sprites_00ff
+
+oam_sprites_upper_lo_pointers:
 	.LOBYTES oam_sprites_0100
 	.LOBYTES oam_sprites_0101
 	.LOBYTES oam_sprites_0102
@@ -445,7 +446,7 @@
 	.BYTE $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 	.BYTE $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 
-;hi
+oam_sprites_lower_hi_pointers:
 	.HIBYTES oam_sprites_0000
 	.HIBYTES oam_sprites_0001
 	.HIBYTES oam_sprites_0002
@@ -702,6 +703,8 @@
 	.HIBYTES oam_sprites_00fd
 	.HIBYTES oam_sprites_00fe
 	.HIBYTES oam_sprites_00ff
+
+oam_sprites_upper_hi_pointers:
 	.HIBYTES oam_sprites_0100
 	.HIBYTES oam_sprites_0101
 	.HIBYTES oam_sprites_0102
