@@ -73,9 +73,9 @@ _thread_call:
 	TAY
 	LDA #$08
 	STA a:zthread_flag, Y
-	LDA thread_call_lo_jumptable, X
+	LDA thread_call_lo_pointers, X
 	STA a:zthread_lo, Y
-	LDA thread_call_hi_jumptable, X
+	LDA thread_call_hi_pointers, X
 	STA a:zthread_hi, Y
 	LDA thread_call_bank_table, X
 	STA a:zthread_upper_bank, Y
@@ -157,7 +157,7 @@ thread_call_stack_pointers_index_table:
 	.BYTE 2
 	.BYTE 2
 
-thread_call_hi_jumptable:
+thread_call_hi_pointers:
 	.HIBYTES $CCB1
 	.HIBYTES _callasm_tiles_update
 	.HIBYTES $90E2
@@ -186,7 +186,7 @@ thread_call_hi_jumptable:
 	.HIBYTES $8C05
 	.HIBYTES $91AD
 
-thread_call_lo_jumptable:
+thread_call_lo_pointers:
 	.LOBYTES $CCB1
 	.LOBYTES _callasm_tiles_update
 	.LOBYTES $90E2
