@@ -1,4 +1,4 @@
-_push_init_sprites_stack:
+_push_sprites_stack:
 	PLA
 	CLC
 	ADC #$01
@@ -16,7 +16,7 @@ _push_init_sprites_stack:
 	PHA
 	JMP (zfunction_a)
 
-_pull_init_sprites_stack:
+_pull_sprites_stack:
 	PLA
 	CLC
 	ADC #$01
