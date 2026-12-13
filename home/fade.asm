@@ -3,8 +3,7 @@ _all_fade_in:
 
 @loop:
 	INC z:zfade_in_out_flag
-	LDA #$04
-	JSR _thread_timer_set
+	thread_timer 4
 	LDA z:zfade_in_out_rate
 	CLC
 	ADC #$10
@@ -62,8 +61,7 @@ _all_fade_out:
 
 @loop:
 	INC z:zfade_in_out_flag
-	LDA #$04
-	JSR _thread_timer_set
+	thread_timer 4
 	LDA z:zfade_in_out_rate
 	SEC
 	SBC #$10
