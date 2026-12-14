@@ -1,5 +1,4 @@
-;oam frameset pointers
-;lo
+oam_frameset_lo_pointers:
 	.LOBYTES oam_frameset_000
 	.LOBYTES oam_frameset_001
 	.LOBYTES oam_frameset_002
@@ -217,7 +216,7 @@
 	.BYTE $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 	.BYTE $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 
-;hi
+oam_frameset_hi_pointers:
 	.HIBYTES oam_frameset_000
 	.HIBYTES oam_frameset_001
 	.HIBYTES oam_frameset_002
