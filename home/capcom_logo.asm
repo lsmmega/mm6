@@ -20,7 +20,7 @@ _capcom_logo:
 @loop_1:
 	JSR _thread_wait
 	JSR _run_objects_ai
-	JSR _sprites
+	JSR _draw_sprites
 	DEC z:zcharge_shot_timer
 	BNE @loop_1
 	DEC airq_ycoord_speed_3

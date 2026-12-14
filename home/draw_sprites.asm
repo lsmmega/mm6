@@ -1,4 +1,4 @@
-_sprites:
+_draw_sprites:
 	LDA #$00
 	STA z:zsprites_pointer
 	TXA

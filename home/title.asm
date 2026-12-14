@@ -29,5 +29,5 @@ _title:
 	INX
 	LDY #$03
 	JSR _specific_oam_coord
-	JSR _sprites
+	JSR _draw_sprites
 	RTS
