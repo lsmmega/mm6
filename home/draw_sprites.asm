@@ -1,6 +1,8 @@
 _draw_sprites:
 	LDA #$00
 	STA z:zsprites_pointer
+
+_draw_sprites_common:
 	TXA
 	PHA
 	JSR _push_sprites_stack
