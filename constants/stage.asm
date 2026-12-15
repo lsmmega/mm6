@@ -1,0 +1,19 @@
+;stages
+.ENUM
+	stage_blizzardman
+	stage_windman
+	stage_plantman
+	stage_flameman
+	stage_yamatoman
+	stage_tomahawkman
+	stage_knightman
+	stage_centaurman
+	stage_x1
+	stage_x2
+	stage_x3
+	stage_x4
+	stage_wily1
+	stage_wily2
+	stage_wily3
+	stage_wily4
+.ENDENUM
