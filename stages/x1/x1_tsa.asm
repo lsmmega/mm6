@@ -1,4 +1,5 @@
-;16x16
+x1_tsa:
+x1_16x16_tsa:
 ;topleft
 	.BYTE $00 ;00
 	.BYTE $04 ;01
@@ -1289,6 +1290,7 @@
 	.BYTE background << 4 | 0 ;FE
 	.BYTE background << 4 | 0 ;FF
 
+x1_32x32_tsa:
 ;32x32, topleft, topright, bottomleft, bottomright
 	.BYTE $95, $00, $00, $91 ;00
 	.BYTE $00, $98, $93, $94 ;01

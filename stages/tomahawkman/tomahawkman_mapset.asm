@@ -1,3 +1,4 @@
+tomahawkman_mapset:
 ;y0
 	.BYTE $00, $00, $00, $00, $00, $00, $00, $00 ;tomahawkman_mapset_00
 	.BYTE $00, $00, $00, $00, $00, $00, $00, $00 ;tomahawkman_mapset_01

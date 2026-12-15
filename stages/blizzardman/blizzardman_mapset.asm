@@ -1,3 +1,4 @@
+blizzardman_mapset:
 ;y0
 	.BYTE $00, $01, $02, $02, $02, $02, $02, $02 ;blizzardman_mapset_00
 	.BYTE $02, $00, $01, $02, $02, $02, $02, $24 ;blizzardman_mapset_01

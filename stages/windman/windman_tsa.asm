@@ -1,4 +1,5 @@
-;16x16
+windman_tsa:
+windman_16x16_tsa:
 ;topleft
 	.BYTE $40 ;00
 	.BYTE $4F ;01
@@ -1289,6 +1290,7 @@
 	.BYTE background << 4 | 0 ;FE
 	.BYTE background << 4 | 0 ;FF
 
+windman_32x32_tsa:
 ;32x32, topleft, topright, bottomleft, bottomright
 	.BYTE $3C, $3C, $3A, $39 ;00
 	.BYTE $3C, $3C, $3A, $3B ;01

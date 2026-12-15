@@ -1,3 +1,4 @@
+knightman_mapset:
 ;y0
 	.BYTE $00, $00, $00, $00, $00, $00, $00, $01 ;knightman_mapset_00
 	.BYTE $01, $1C, $1D, $1C, $1D, $11, $1B, $01 ;knightman_mapset_01

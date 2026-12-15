@@ -1,4 +1,5 @@
-;16x16
+tomahawkman_tsa:
+tomahawkman_16x16_tsa:
 ;topleft
 	.BYTE $9F ;00
 	.BYTE $03 ;01
@@ -1289,6 +1290,7 @@
 	.BYTE background << 4 | 0 ;FE
 	.BYTE background << 4 | 0 ;FF
 
+tomahawkman_32x32_tsa:
 ;32x32, topleft, topright, bottomleft, bottomright
 	.BYTE $08, $08, $08, $08 ;00
 	.BYTE $08, $08, $01, $02 ;01

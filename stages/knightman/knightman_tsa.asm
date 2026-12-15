@@ -1,4 +1,5 @@
-;16x16
+knightman_tsa:
+knightman_16x16_tsa:
 ;topleft
 	.BYTE $00 ;00
 	.BYTE $01 ;01
@@ -1289,6 +1290,7 @@
 	.BYTE background << 4 | 0 ;FE
 	.BYTE background << 4 | 0 ;FF
 
+knightman_32x32_tsa:
 ;32x32, topleft, topright, bottomleft, bottomright
 	.BYTE $20, $21, $28, $29 ;00
 	.BYTE $16, $17, $06, $07 ;01

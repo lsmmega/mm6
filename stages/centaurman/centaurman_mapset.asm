@@ -1,3 +1,4 @@
+centaurman_mapset:
 ;y0
 	.BYTE $00, $01, $02, $03, $04, $04, $04, $05 ;centaurman_mapset_00
 	.BYTE $1F, $20, $04, $04, $04, $21, $00, $22 ;centaurman_mapset_01

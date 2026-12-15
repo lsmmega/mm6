@@ -1,4 +1,5 @@
-;16x16
+flameman_tsa:
+flameman_16x16_tsa:
 ;topleft
 	.BYTE $70 ;00
 	.BYTE $40 ;01
@@ -1289,6 +1290,7 @@
 	.BYTE background << 4 | 0 ;FE
 	.BYTE background << 4 | 3 ;FF
 
+flameman_32x32_tsa:
 ;32x32, topleft, topright, bottomleft, bottomright
 	.BYTE $2B, $32, $2D, $33 ;00
 	.BYTE $52, $46, $53, $4A ;01

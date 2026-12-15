@@ -1,3 +1,4 @@
+yamatoman_mapset:
 ;y0
 	.BYTE $00, $00, $01, $02, $03, $04, $05, $03 ;yamatoman_mapset_00
 	.BYTE $28, $29, $2A, $28, $29, $2A, $27, $27 ;yamatoman_mapset_01

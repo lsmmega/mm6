@@ -1,3 +1,4 @@
+wily4_mapset:
 ;y0
 	.BYTE $00, $01, $02, $03, $04, $05, $06, $02 ;wily4_mapset_00
 	.BYTE $2F, $30, $14, $24, $31, $1A, $32, $33 ;wily4_mapset_01

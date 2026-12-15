@@ -1,4 +1,5 @@
-;16x16
+wily2_tsa:
+wily2_16x16_tsa:
 ;topleft
 	.BYTE $00 ;00
 	.BYTE $22 ;01
@@ -1289,6 +1290,7 @@
 	.BYTE background << 4 | 0 ;FE
 	.BYTE background << 4 | 3 ;FF
 
+wily2_32x32_tsa:
 ;32x32, topleft, topright, bottomleft, bottomright
 	.BYTE $04, $05, $05, $07 ;00
 	.BYTE $06, $04, $04, $05 ;01

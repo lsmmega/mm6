@@ -1,3 +1,4 @@
+flameman_mapset:
 ;y0
 	.BYTE $00, $01, $02, $03, $04, $05, $06, $06 ;flameman_mapset_00
 	.BYTE $29, $2A, $2B, $2C, $01, $02, $03, $04 ;flameman_mapset_01

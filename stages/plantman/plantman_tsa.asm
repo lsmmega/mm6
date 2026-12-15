@@ -1,4 +1,5 @@
-;16x16
+plantman_tsa:
+plantman_16x16_tsa:
 ;topleft
 	.BYTE $9F ;00
 	.BYTE $44 ;01
@@ -1289,6 +1290,7 @@
 	.BYTE background << 4 | 0 ;FE
 	.BYTE background << 4 | 3 ;FF
 
+plantman_32x32_tsa:
 ;32x32, topleft, topright, bottomleft, bottomright
 	.BYTE $40, $41, $48, $45 ;00
 	.BYTE $42, $43, $4A, $4B ;01

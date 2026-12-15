@@ -1,3 +1,4 @@
+plantman_mapset:
 ;y0
 	.BYTE $00, $01, $02, $03, $01, $03, $01, $03 ;plantman_mapset_00
 	.BYTE $01, $03, $01, $03, $01, $03, $01, $03 ;plantman_mapset_01

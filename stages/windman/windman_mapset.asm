@@ -1,3 +1,4 @@
+windman_mapset:
 ;y0
 	.BYTE $00, $00, $01, $02, $03, $04, $04, $05 ;windman_mapset_00
 	.BYTE $1A, $1A, $1B, $05, $1B, $11, $1C, $05 ;windman_mapset_01

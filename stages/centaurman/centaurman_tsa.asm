@@ -1,4 +1,5 @@
-;16x16
+centaurman_tsa:
+centaurman_16x16_tsa:
 ;topleft
 	.BYTE $00 ;00
 	.BYTE $01 ;01
@@ -1289,6 +1290,7 @@
 	.BYTE background << 4 | 0 ;FE
 	.BYTE background << 4 | 0 ;FF
 
+centaurman_32x32_tsa:
 ;32x32, topleft, topright, bottomleft, bottomright
 	.BYTE $68, $68, $68, $68 ;00
 	.BYTE $50, $51, $50, $51 ;01
