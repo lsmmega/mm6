@@ -335,7 +335,7 @@ _irq_knight_1:
 	BNE @not_arrived
 
 @arrived:
-	LDA z:zscreen
+	LDA z:zscreen_high
 	CMP #$06
 	BEQ @stop
 	track_queue track_spike_ceiling_up
@@ -356,7 +356,7 @@ _irq_knight_1:
 	STA airq_ycoord_speed_1 + $16
 
 @run_loop:
-	LDA z:zscreen
+	LDA z:zscreen_high
 	CMP #$06
 	BNE @not_stop
 	track_queue track_spike_ceiling_end

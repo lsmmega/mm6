@@ -42,7 +42,8 @@
 	zlast_bank_data_1                            = $4A
 	zlast_bank_data_2                            = $4B
 	zlast_bank_select                            = $4C
-	zscreen                                      = $57
+	zcurrent_stage                               = $51
+	zscreen_high                                 = $57
 	zdraw_vertical_process_2                     = $5B
 	zdraw_screen_upper_ppu_address               = $5C
 	zdraw_screen_ppu_attibutes                   = $5E
@@ -65,7 +66,17 @@
 	ztiles_bank                                  = $8A
 	zsprites_pointer                             = $8C
 	zoam_attributes                              = $8D
+	zcurrent_objects_index_handle                = $8F
+	zobjects_stack_temp                          = $90
+	zobjects_toward                              = $99
+	za_button_flag                               = $9A
 	zcharge_shot_timer                           = $9B
+	zjet_measure                                 = $9C
+	zjet_restore_measure                         = $9D
+	zmegaman_xcoord_low                          = $9F
+	zpower_measure                               = $A5
+	z1up                                         = $A9
+	zcurrent_megaman_palette_index               = $AE
 	zaudio_queue                                 = $B0
 	zplayback_flag                               = $C0
 	zaudio_C1                                    = $C1
@@ -100,6 +111,8 @@
 	zrandom_2                                    = $E0
 	zrandom_3                                    = $E1
 	zrandom_4                                    = $E2
+	zdoor_ycoord                                 = $EF
+	zstage_status                                = $F0
 	znmi_wait                                    = $F2
 	znmi_frame                                   = $F3
 	zirq_flag                                    = $F4
@@ -111,7 +124,7 @@
 	zppu_ctrl                                    = $FC
 	zppu_mask                                    = $FD
 
-	astack                       = $100
+	astack = $100
 
 ;oam
 	oam_hi_addr     = 2
@@ -121,10 +134,12 @@
 	aoam_x          = oam_hi_addr << 8 + 3
 
 	adraw_screen_attributes      = $300
+	adestroy_block_flags         = $340
 	acurrent_background_palette  = $360
 	abackground_palette_set      = $380
 	aobject_id                   = $3A0
 	aobject_flag                 = $3B7
+	aobject_hp                   = $3E5
 	aobject_index                = $3FC
 	aobject_hi_pointer           = $413
 	aobject_lo_pointer           = $42A
@@ -147,8 +162,11 @@
 	airq_ycoord_speed_2          = $5F6
 	airq_ycoord_speed_fraction_3 = $60D
 	airq_ycoord_speed_3          = $624
+	aboss_exist_flag             = $642
 	anext_enemy_on_stage         = $649
 	aprevious_enemy_on_stage     = $64A
+	alast_scrolling_gfx_queue    = $64F
+	aget_item_flags              = $650
 	airq_ppu_hi_address          = $671
 	airq_scanline                = $672
 	airq_blizzard_scanline_1     = $673
@@ -161,9 +179,17 @@
 	ademo_play_flag              = $67D
 	ademo_play_timer             = $67E
 	ademo_play_index             = $67F
+	ademo_play_stage             = $681
+	acheckpoint_screen           = $684
+	acheckpoint_gfx_queue        = $685
+	acheckpoint_palette_index    = $686
+	aweapon_energy               = $688
+	agame_progress               = $692
+	acurrent_weapon              = $699
 	aconveyor_speed              = $69B
 	ascreen_ycoord_offset        = $69C
 	ascreen_xcoord_offset        = $69D
+	alast_screen_palette_index   = $69E
 	apalette_bank_select         = $6A0
 	acurrent_screen_xcoord       = $6A7
 	acurrent_screen              = $6A8

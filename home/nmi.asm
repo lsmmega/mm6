@@ -48,7 +48,7 @@ nmi:
 	ADC ascreen_xcoord_offset
 	STA acurrent_screen_xcoord
 	STA PPU_SCROLL
-	LDA z:zscreen
+	LDA z:zscreen_high
 	STA acurrent_screen
 	LDA z:zscreen_ycoord
 	CLC
@@ -122,7 +122,7 @@ nmi:
 	ADC ascreen_xcoord_offset
 	STA acurrent_screen_xcoord
 	STA PPU_SCROLL
-	LDA z:zscreen
+	LDA z:zscreen_high
 	STA acurrent_screen
 	LDA z:zscreen_ycoord
 	CLC
