@@ -7,6 +7,20 @@
 ;energy balancer
 	got_energy_balancer = 1
 
+;objects default flags zero set
+	objects_visible            = 0
+	objects_frameset_run       = 0
+	objects_foreground         = 0
+	objects_horizontal_regular = 0
+	objects_vertical_regular   = 0
+
+;objects default flags set
+	objects_invisible          = 1 << 0
+	objects_frameset_stop      = 1 << 1
+	objects_background         = 1 << 5
+	objects_horizontal_reverse = 1 << 6
+	objects_vertical_reverse   = 1 << 7
+
 ;palettes set flags
 	palettes_set_black_common = 1 << 6
 	palettes_set_end          = 1 << 7

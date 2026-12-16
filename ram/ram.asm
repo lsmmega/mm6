@@ -133,6 +133,7 @@
 	zrandom_4                                    = $E2
 	zdoor_ycoord                                 = $EF
 	zgame_status                                 = $F0
+	zadditional_nametable                        = $F1
 	znmi_wait                                    = $F2
 	znmi_frame                                   = $F3
 	zirq_flag                                    = $F4

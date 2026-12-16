@@ -102,7 +102,7 @@
 	track_wily_ufo
 	track_64
 	track_get_weapon_blast
-	;init_audio         ;F0, F8
+	init_audio = $F0 ;F8
 	;init_sfx           ;F1, F9
 	;init_music         ;F2, FA
 	;pause_music        ;F3, FB
