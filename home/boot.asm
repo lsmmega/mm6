@@ -122,5 +122,5 @@ _callasm_boot:
 	JMP @go_to_stage_without_init
 
 @not_megaman_death:
-	JSR $F6CF ;wily_castle_cutscene
+	JSR _jmp_wily_castle_cutscene
 	JMP @go_to_stage
