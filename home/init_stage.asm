@@ -34,7 +34,7 @@ _init_stage:
 	LDA #$00
 	STA z:zppu_mask
 	STA PPU_MASK
-	STA z:zstage_status
+	STA z:zgame_status
 	STA z:zcharge_shot_timer
 	STA ablizzard_marine_ycoord_offset_collision + 1
 	STA z:zirq_flag

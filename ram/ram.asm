@@ -59,6 +59,7 @@
 	zycoord_to_ppu_address_temp                  = $5D
 	zdraw_screen_ppu_attibutes                   = $5E
 	zdraw_screen_flag                            = $60
+	zcoord_to_draw_ram_index                     = $61
 	zstage_16x16_tsa_pointer                     = $62
 	zcurrent_16x16_tsa_pointer                   = $64
 	zstage_32x32_tsa_pointer                     = $66
@@ -131,7 +132,7 @@
 	zrandom_3                                    = $E1
 	zrandom_4                                    = $E2
 	zdoor_ycoord                                 = $EF
-	zstage_status                                = $F0
+	zgame_status                                 = $F0
 	znmi_wait                                    = $F2
 	znmi_frame                                   = $F3
 	zirq_flag                                    = $F4
@@ -203,6 +204,7 @@
 	ademo_play_index                         = $67F
 	alast_screen_gfx_queue                   = $680
 	ademo_play_stage                         = $681
+	anametable_temp                          = $682
 	acheckpoint_screen                       = $684
 	acheckpoint_gfx_queue                    = $685
 	acheckpoint_palette_index                = $686
@@ -214,8 +216,11 @@
 	ascreen_xcoord_offset                    = $69D
 	alast_screen_palette_index               = $69E
 	apalette_bank_select                     = $6A0
+	ae_tank                                  = $6A1
+	aweapon_menu_cursor                      = $6A2
 	acurrent_screen_xcoord                   = $6A7
 	acurrent_screen                          = $6A8
+	acharge_max_timer                        = $6AB
 	aopening_subtitle_timer                  = $6AC
 	achannel_instrument                      = $700
 	astats_adsr_state                        = $704

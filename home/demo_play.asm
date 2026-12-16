@@ -86,7 +86,7 @@ _demo_play:
 	JSR _draw_bar
 	callasm asm_gfx_queue_on_screen
 	JSR _thread_wait
-	LDA z:zstage_status
+	LDA z:zgame_status
 	BEQ @loop
 	LDA #$00
 	STA ademo_play_flag
