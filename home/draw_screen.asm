@@ -16,7 +16,7 @@ _draw_screen:
 	STA PPU_ADDRESS
 
 @loop_1:
-	LDA adraw_screen_tiles, X
+	LDA adraw_screen_tiles_2, X
 	STA PPU_DATA
 	INX
 	DEY
@@ -62,7 +62,7 @@ _draw_screen:
 	STA PPU_ADDRESS
 
 @loop_3:
-	LDA adraw_screen_tiles, X
+	LDA adraw_screen_tiles_2, X
 	STA PPU_DATA
 	INX
 	DEY

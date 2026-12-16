@@ -59,6 +59,8 @@
 	zycoord_to_ppu_address_temp                  = $5D
 	zdraw_screen_ppu_attibutes                   = $5E
 	zdraw_screen_flag                            = $60
+	zstage_16x16_tsa_pointer                     = $62
+	zspecific_16x16_tsa_pointer                  = $64
 	zstage_32x32_tsa_pointer                     = $66
 	zdraw_screen_ppu_address_to_attributes_index = $6A
 	zcoord_to_32x32_attributes                   = $6B
@@ -72,6 +74,7 @@
 	zobjects_xcoord_pointer                      = $7A
 	zobjects_ycoord_pointer                      = $7C
 	zobjects_set_pointer                         = $7E
+	zspecific_16x16_tsa_index                    = $80
 	ztiles_pointer                               = $81
 	ztiles_address                               = $83
 	ztiles_ppu_address                           = $85
@@ -232,8 +235,8 @@
 	anote_ads_remain                         = $740
 	achannel_loop_counter                    = $744
 	achannel_handle                          = $77C
-	ascreen_ppu_address                      = $780
-	adraw_screen_tiles                       = $7B0
+	adraw_screen_tiles_1                     = $780
+	adraw_screen_tiles_2                     = $7B0
 	asprites_object_id_ram_index             = $7D9
 	agfx_queue                               = $7F0
 	agfx_queue_index                         = $7F8

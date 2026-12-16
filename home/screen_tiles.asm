@@ -6,7 +6,7 @@ _screen_tiles:
 
 @loop_1:
 	LDY #$00
-	LDA ascreen_ppu_address, X
+	LDA adraw_screen_tiles_1, X
 	BPL @not_vertical
 	LDY #draw_vertical
 
@@ -15,15 +15,15 @@ _screen_tiles:
 	AND #%01111111
 	TAY
 	INX
-	LDA ascreen_ppu_address, X
+	LDA adraw_screen_tiles_1, X
 	STA PPU_ADDRESS
 	INX
-	LDA ascreen_ppu_address, X
+	LDA adraw_screen_tiles_1, X
 	STA PPU_ADDRESS
 	INX
 
 @loop_2:
-	LDA ascreen_ppu_address, X
+	LDA adraw_screen_tiles_1, X
 	STA PPU_DATA
 	INX
 	DEY
