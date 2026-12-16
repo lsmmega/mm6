@@ -28,12 +28,14 @@
 	callasm_3b91ad
 .ENDENUM
 
-	asm_screen_set          = 0 | 0 << 6
-	asm_opening             = 1 | 0 << 6
-	asm_move_screen         = 0 | 1 << 6
-	asm_object_set          = 1 | 1 << 6
-	asm_load_enemies        = 2 | 1 << 6
-	asm_gfx_queue_on_screen = 4 | 1 << 6
-	asm_load_object_set     = 6 | 1 << 6
-	asm_load_progress       = 7 | 1 << 6
-	asm_get_weapon          = 10 | 1 << 6
+	asm_screen_set               = 0 | 0 << 6
+	asm_opening                  = 1 | 0 << 6
+	asm_check_game_over_password = 2 | 0 << 6
+	asm_move_screen              = 0 | 1 << 6
+	asm_object_set               = 1 | 1 << 6
+	asm_load_enemies             = 2 | 1 << 6
+	asm_gfx_queue_on_screen      = 4 | 1 << 6
+	asm_load_object_set          = 6 | 1 << 6
+	asm_load_progress            = 7 | 1 << 6
+	asm_get_weapon               = 10 | 1 << 6
+	asm_load_password_palettes   = 12 | 1 << 6

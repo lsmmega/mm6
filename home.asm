@@ -53,7 +53,7 @@
 .INCBIN  "home/home_3_0_4_0_1.bin"
 .INCLUDE "home/frameset.asm"
 .INCBIN  "home/home_3_0_4_1.bin"
-.INCLUDE "home/f2aa.asm"
+.INCLUDE "home/callasm_miscellaneous.asm"
 .INCBIN  "home/home_3_0_5.bin"
 .INCLUDE "home/game_progress.asm"
 .INCBIN  "home/home_3_0_6.bin"

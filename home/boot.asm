@@ -92,7 +92,7 @@ _callasm_boot:
 	LDA z:zgame_status
 	CMP #$03
 	BNE @not_game_over
-	JSR $F2B4 ;game_over
+	JSR _jmp_check_game_over_password
 	LDA #$02
 	STA z:z1up
 	LDA z:zbankswitch_index
@@ -107,8 +107,8 @@ _callasm_boot:
 	BIT bittest3
 	BNE @jmp_stage_select
 	DEC z:zcurrent_stage
-	JSR _jmp_get_weapon ;get_weapon
-	JSR $F2B4 ;game_over
+	JSR _jmp_get_weapon
+	JSR _jmp_check_game_over_password
 	LDA z:zbankswitch_index
 	BEQ @jmp_stage_select
 	JMP @go_to_stage
