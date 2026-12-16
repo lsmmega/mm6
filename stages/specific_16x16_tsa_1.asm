@@ -1031,6 +1031,7 @@ specific_16x16_tsa:
 	.BYTE $00 ;FE
 	.BYTE $1F ;FF
 
+specific_16x16_tsa_attributes:
 ;attributes
 	.BYTE topleft_palette_0 | topright_palette_0 | bottomleft_palette_0 | bottomright_palette_0 ;00
 	.BYTE topleft_palette_0 | topright_palette_0 | bottomleft_palette_0 | bottomright_palette_0 ;01
