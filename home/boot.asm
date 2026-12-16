@@ -107,7 +107,7 @@ _callasm_boot:
 	BIT bittest3
 	BNE @jmp_stage_select
 	DEC z:zcurrent_stage
-	JSR $F6FB ;get_weapon
+	JSR _jmp_get_weapon ;get_weapon
 	JSR $F2B4 ;game_over
 	LDA z:zbankswitch_index
 	BEQ @jmp_stage_select

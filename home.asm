@@ -59,6 +59,8 @@
 .INCBIN  "home/home_3_0_6.bin"
 .INCLUDE "home/game_progress_on_stage_table.asm"
 .INCBIN  "home/home_3_0_7.bin"
+.INCLUDE "home/get_weapon.asm"
+.INCBIN  "home/home_3_0_8.bin"
 .INCLUDE "home/init_bank_data.asm"
 .INCBIN  "home/home_3_1.bin"
 .INCLUDE "home/bittest.asm"

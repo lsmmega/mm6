@@ -36,3 +36,4 @@
 	asm_gfx_queue_on_screen = 4 | 1 << 6
 	asm_load_object_set     = 6 | 1 << 6
 	asm_load_progress       = 7 | 1 << 6
+	asm_get_weapon          = 10 | 1 << 6
