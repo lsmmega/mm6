@@ -47,7 +47,8 @@
 	ztsa_xcoord_high                             = $4F
 	ztsa_ycoord_high                             = $50
 	zcurrent_stage                               = $51
-	zstage_mapset_pointer                        = $52
+	zmapset_pointer                              = $52
+	zcurrent_mapset_pointer                      = $54
 	zscreen_xcoord_low                           = $56
 	zscreen_xcoord_high                          = $57
 	zscreen_ycoord_low                           = $58
