@@ -2,9 +2,9 @@ _draw_specific_16x16_tsa:
 	LDA z:zstage_tsa_bank
 	JSR _push_bankswitch
 	LDA #>specific_16x16_tsa
-	STA z:zspecific_16x16_tsa_pointer + 1
+	STA z:zcurrent_16x16_tsa_pointer + 1
 	LDA #<specific_16x16_tsa
-	STA z:zspecific_16x16_tsa_pointer
+	STA z:zcurrent_16x16_tsa_pointer
 	LDX z:zscreen_tiles
 	LDA #$02
 	STA adraw_screen_tiles_1, X
@@ -19,17 +19,17 @@ _draw_specific_16x16_tsa:
 	STA adraw_screen_tiles_1 + $07, X
 	LDY z:zspecific_16x16_tsa_index
 	INC z:zspecific_16x16_tsa_index
-	LDA (zspecific_16x16_tsa_pointer), Y
-	INC z:zspecific_16x16_tsa_pointer + 1
+	LDA (zcurrent_16x16_tsa_pointer), Y
+	INC z:zcurrent_16x16_tsa_pointer + 1
 	STA adraw_screen_tiles_1 + $03, X
-	LDA (zspecific_16x16_tsa_pointer), Y
-	INC z:zspecific_16x16_tsa_pointer + 1
+	LDA (zcurrent_16x16_tsa_pointer), Y
+	INC z:zcurrent_16x16_tsa_pointer + 1
 	STA adraw_screen_tiles_1 + $04, X
-	LDA (zspecific_16x16_tsa_pointer), Y
-	INC z:zspecific_16x16_tsa_pointer + 1
+	LDA (zcurrent_16x16_tsa_pointer), Y
+	INC z:zcurrent_16x16_tsa_pointer + 1
 	STA adraw_screen_tiles_1 + $08, X
-	LDA (zspecific_16x16_tsa_pointer), Y
-	INC z:zspecific_16x16_tsa_pointer + 1
+	LDA (zcurrent_16x16_tsa_pointer), Y
+	INC z:zcurrent_16x16_tsa_pointer + 1
 	STA adraw_screen_tiles_1 + $09, X
 	LDA #$01
 	STA adraw_screen_tiles_1 + $0A, X
@@ -40,7 +40,7 @@ _draw_specific_16x16_tsa:
 	LDA z:zcoord_to_32x32_attributes
 	ASL
 	ASL
-	ORA (zspecific_16x16_tsa_pointer), Y
+	ORA (zcurrent_16x16_tsa_pointer), Y
 	AND #%00001111
 	TAX
 	LDY z:zdraw_screen_ppu_address_to_attributes_index

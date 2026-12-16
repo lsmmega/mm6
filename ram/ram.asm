@@ -60,8 +60,9 @@
 	zdraw_screen_ppu_attibutes                   = $5E
 	zdraw_screen_flag                            = $60
 	zstage_16x16_tsa_pointer                     = $62
-	zspecific_16x16_tsa_pointer                  = $64
+	zcurrent_16x16_tsa_pointer                   = $64
 	zstage_32x32_tsa_pointer                     = $66
+	zcurrent_32x32_tsa_pointer                   = $68
 	zdraw_screen_ppu_address_to_attributes_index = $6A
 	zcoord_to_32x32_attributes                   = $6B
 	zdraw_vertical_process_1                     = $6C
