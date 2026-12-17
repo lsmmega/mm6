@@ -58,7 +58,6 @@
 .INCLUDE "home/callasm_miscellaneous.asm"
 .INCBIN  "home/home_3_0_5.bin"
 .INCLUDE "home/game_progress.asm"
-.INCBIN  "home/home_3_0_6_0.bin"
 .INCLUDE "home/password_cursor.asm"
 .INCBIN  "home/home_3_0_6_1.bin"
 .INCLUDE "home/game_progress_on_stage_table.asm"
