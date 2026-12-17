@@ -6,7 +6,7 @@ _password:
 	STA airq_ycoord_speed_fraction_1
 	STA airq_ycoord_speed_1
 
-@loop_1:
+_password_mainloop:
 	LDX #$00
 	LDY #$A7
 	JSR _frameset
@@ -24,12 +24,12 @@ _password:
 	LDA z:zjoy1_pressed_bits
 	BEQ @wait_input
 	BIT bittest4
-	BNE @end
+	BNE _password_end
 	BIT bittest7
 	BEQ @a_button_not_pressed
-	JSR @set_password_cursor_ycoord_offset
+	JSR _set_password_cursor_ycoord_offset
 	LDA adraw_screen_attributes, Y
-	BEQ @not_set_1
+	BEQ @not_set
 	AND #%01111111
 	TAX
 	LDA #$00
@@ -38,12 +38,12 @@ _password:
 @max:
 	LDA #$00
 	STA aobject_id, X
-	JMP @loop_1
+	JMP _password_mainloop
 
-@not_set_1:
+@not_set:
 	LDY #$01
 	JSR _set_object
-	BCS @loop_1
+	BCS _password_mainloop
 	CPX #$10
 	BEQ @max
 	LDY #$9D
@@ -52,11 +52,11 @@ _password:
 	STA aobject_xcoord_low, X
 	LDA aobject_ycoord_low
 	STA aobject_ycoord_low, X
-	JSR @set_password_cursor_ycoord_offset
+	JSR _set_password_cursor_ycoord_offset
 	TXA
 	ORA #$80
 	STA adraw_screen_attributes, Y
-	JMP @loop_1
+	JMP _password_mainloop
 
 @a_button_not_pressed:
 	AND #right_button | left_button
@@ -68,7 +68,7 @@ _password:
 	TAY
 	LDA password_cursor_x_row, Y
 	CMP #$06
-	BEQ @end
+	BEQ _password_end
 	STA airq_ycoord_speed_fraction_1
 	LDA z:zjoy1_pressed_bits
 	AND #down_button | up_button
@@ -82,12 +82,12 @@ _password:
 	TAY
 	LDA password_cursor_y_row, Y
 	STA airq_ycoord_speed_1
-	JMP @loop_1
+	JMP _password_mainloop
 
-@quit:
+_password_quit:
 	RTS
 
-@end:
+_password_end:
 	LDA #$5B
 	STA aobject_ycoord_low
 	LDA #$D4
@@ -96,15 +96,15 @@ _password:
 	LDY #$A8
 	JSR _frameset
 
-@loop_2:
+@loop:
 	JSR _draw_sprites
 	JSR _thread_wait
 	LDA z:zjoy1_pressed_bits
 	AND #start_button | a_button
-	BNE @check_password
+	BNE _check_password
 	LDA z:zjoy1_pressed_bits
 	AND #right_button | left_button
-	BEQ @loop_2
+	BEQ @loop
 	LDY #$00
 	AND #left_button
 	BEQ @right
@@ -112,9 +112,9 @@ _password:
 
 @right:
 	STY airq_ycoord_speed_fraction_1
-	JMP @loop_1
+	JMP _password_mainloop
 
-@set_password_cursor_ycoord_offset:
+_set_password_cursor_ycoord_offset:
 	LDY airq_ycoord_speed_1
 	LDA airq_ycoord_speed_fraction_1
 	CLC
@@ -122,7 +122,7 @@ _password:
 	TAY
 	RTS
 
-;undo
+_calc_password_to_coord:
 	LDA #$00
 	STA airq_ycoord_speed_1
 	TYA
@@ -138,7 +138,7 @@ _password:
 	STA airq_ycoord_speed_fraction_1
 	RTS
 
-@check_password:
+_check_password:
 	LDA #$FF
 	STA agame_progress
 	STA agame_progress + 1
@@ -182,20 +182,20 @@ _password:
 	STA z:z0B
 	LDY #$23
 
-@loop_3:
+@loop_1:
 	LDA adraw_screen_attributes, Y
-	BEQ @not_set_2
+	BEQ @not_set
 	LDA (z08), Y
-	BMI @not_set_2
+	BMI @not_set
 	TAX
 	LDA agame_progress, X
 	BPL @error
 	LDA (z0A), Y
 	STA agame_progress, X
 
-@not_set_2:
+@not_set:
 	DEY
-	BPL @loop_3
+	BPL @loop_1
 	LDA agame_progress
 	ORA agame_progress + 1
 	ORA agame_progress + 2
@@ -203,19 +203,84 @@ _password:
 	BMI @error
 	LDY #$03
 
-@loop_4:
+@loop_2:
 	LDA agame_progress, Y
 	AND #%00000100
 	LSR
 	ORA agame_progress, Y
 	STA agame_progress, Y
 	DEY
-	BPL @loop_4
-	JMP @quit
+	BPL @loop_2
+	JMP _password_quit
 
 @error:
 	track_queue track_error
 	callasma asm_screen_set, $16
 	JSR _wait_for_error_pressed
 	callasma asm_screen_set, $17
-	JMP @end
+	JMP _password_end
+
+_show_password:
+	LDA z:znmi_frame
+	AND #%00000010
+	ORA aenergy_balancer_flag
+	PHA
+	TAY
+	LDA use_password_table_with_energy_balancer_index, Y
+	PHA
+	CLC
+	ADC #<password_oam_to_ram_index_table
+	STA z:z0C
+	LDA #>password_oam_to_ram_index_table
+	ADC #$00
+	STA z:z0D
+	PLA
+	CLC
+	ADC #<password_clear_flag_table
+	STA z:z0E
+	LDA #>password_clear_flag_table
+	ADC #$00
+	STA z:z0F
+	LDY #$01
+	JSR _set_object
+	LDY #$9D
+	JSR _frameset
+	PLA
+	TAY
+	LDA show_password_set_energy_balancer_xcoord_table, Y
+	STA aobject_xcoord_low, X
+	LDA show_password_set_energy_balancer_ycoord_table, Y
+	STA aobject_ycoord_low, X
+	LDX #$03
+
+@loop:
+	LDY #$24
+
+@nz_2:
+	TXA
+
+@nz_1:
+	DEY
+	CMP (z0C), Y
+	BNE @nz_1
+	LDA agame_progress, X
+	CMP (z0E), Y
+	BNE @nz_2
+	JSR _calc_password_to_coord
+	TXA
+	PHA
+	LDY #$01
+	JSR _set_object
+	LDY #$9D
+	JSR _frameset
+	LDY airq_ycoord_speed_fraction_1
+	LDA password_cursor_xcoord_table, Y
+	STA aobject_xcoord_low, X
+	LDY airq_ycoord_speed_1
+	LDA password_cursor_ycoord_table, Y
+	STA aobject_ycoord_low, X
+	PLA
+	TAX
+	DEX
+	BPL @loop
+	RTS

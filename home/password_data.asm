@@ -26,8 +26,13 @@ password_set_energy_balancer_flag_table:
 ;E6, E5, F5, F6
 	.BYTE 0, 1, 0, 1
 
-;undo
-	.BYTE $8C, $7C, $7C, $8C, $73, $73, $83, $83
+show_password_set_energy_balancer_xcoord_table:
+;E6, E5, F5, F6
+	.BYTE $8C, $7C, $7C, $8C
+
+show_password_set_energy_balancer_ycoord_table:
+;E6, E5, F5, F6
+	.BYTE $73, $73, $83, $83
 
 password_oam_to_ram_index_table:
 ;E5
