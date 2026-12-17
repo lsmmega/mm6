@@ -40,7 +40,7 @@ _callasm_boot:
 	LDA airq_ycoord_speed_fraction_1
 	BEQ @stage_select
 	JSR _all_fade_in
-	JSR $F2C2 ;password
+	JSR _password
 
 @stage_select:
 	callasm asm_load_enemies

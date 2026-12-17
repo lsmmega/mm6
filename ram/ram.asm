@@ -211,6 +211,7 @@
 	acheckpoint_palette_index                = $686
 	aweapon_energy                           = $688
 	agame_progress                           = $692
+	aenergy_balancer_flag                    = $696
 	acurrent_weapon                          = $699
 	aconveyor_speed                          = $69B
 	ascreen_ycoord_offset                    = $69C
