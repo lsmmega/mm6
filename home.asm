@@ -55,6 +55,8 @@
 .INCBIN  "home/home_3_0_4_1.bin"
 .INCLUDE "home/check_object.asm"
 .INCBIN  "home/home_3_0_4_2.bin"
+.INCLUDE "home/adc_sbc_1_common.asm"
+.INCBIN  "home/home_3_0_4_3.bin"
 .INCLUDE "home/callasm_miscellaneous.asm"
 .INCBIN  "home/home_3_0_5.bin"
 .INCLUDE "home/game_progress.asm"
