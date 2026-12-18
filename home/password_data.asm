@@ -130,7 +130,7 @@ password_got_beat_plate_flags_table:
 	.BYTE 1 << 2 ;knightman
 	.BYTE 1 << 2 ;centaurman
 
-clear_black_screen_set_table:
+stage_clear_black_screen_set_table:
 	.BYTE $30
 	.BYTE $31
 	.BYTE $33
