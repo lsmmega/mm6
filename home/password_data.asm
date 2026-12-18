@@ -100,7 +100,7 @@ password_clear_flag_table:
 	.BYTE password_flame_clear | password_centaur_clear, password_tomahawk_clear,                     password_plant_clear | password_knight_clear,                         password_plant_clear | password_got_t_plate,       password_not_clear,                                                  password_not_clear
 	.BYTE password_centaur_clear | password_got_a_plate, password_flame_clear | password_got_a_plate, password_flame_clear | password_centaur_clear | password_got_a_plate, password_blizzard_clear | password_got_b_plate,    password_not_clear,                                                  password_not_clear
 
-game_progress_on_stage_index_ram_table:
+password_on_stage_index_ram_table:
 	.BYTE 0 ;blizzardman
 	.BYTE 1 ;windman
 	.BYTE 3 ;plantman
@@ -110,7 +110,7 @@ game_progress_on_stage_index_ram_table:
 	.BYTE 3 ;knightman
 	.BYTE 2 ;centaurman
 
-game_progress_on_stage_flags_table:
+password_on_stage_flags_table:
 	.BYTE 1 << 0 ;blizzardman
 	.BYTE 1 << 0 ;windman
 	.BYTE 1 << 0 ;plantman
@@ -119,3 +119,23 @@ game_progress_on_stage_flags_table:
 	.BYTE 1 << 1 ;tomahawkman
 	.BYTE 1 << 1 ;knightman
 	.BYTE 1 << 1 ;centaurman
+
+password_got_beat_plate_flags_table:
+	.BYTE 1 << 0 ;blizzardman
+	.BYTE 1 << 0 ;windman
+	.BYTE 1 << 0 ;plantman
+	.BYTE 1 << 0 ;flameman
+	.BYTE 1 << 2 ;yamatoman
+	.BYTE 1 << 2 ;tomahawkman
+	.BYTE 1 << 2 ;knightman
+	.BYTE 1 << 2 ;centaurman
+
+clear_black_screen_set_table:
+	.BYTE $30
+	.BYTE $31
+	.BYTE $33
+	.BYTE $32
+	.BYTE $35
+	.BYTE $34
+	.BYTE $36
+	.BYTE $37

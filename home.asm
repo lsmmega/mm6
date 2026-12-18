@@ -65,7 +65,6 @@
 .INCBIN  "home/home_3_0_5.bin"
 .INCLUDE "home/game_progress.asm"
 .INCLUDE "home/password_data.asm"
-.INCBIN  "home/home_3_0_7_0.bin"
 .INCLUDE "home/wily_castle_cutscene.asm"
 .INCBIN  "home/home_3_0_7_1.bin"
 .INCLUDE "home/get_weapon.asm"

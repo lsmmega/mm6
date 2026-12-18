@@ -27,7 +27,7 @@ _ready:
 
 @not_wily_3:
 	LDY z:zcurrent_stage
-	JSR _set_game_progress_palette
+	JSR _anded_game_progress
 	BCC @not_upper
 	LDA #$01
 	STA apalette_bank_select

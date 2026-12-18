@@ -222,6 +222,8 @@
 	aweapon_menu_cursor                      = $6A2
 	acurrent_screen_xcoord                   = $6A7
 	acurrent_screen                          = $6A8
+	arefighting_xcoord                       = $6A9
+	arefighting_ycoord                       = $6AA
 	acharge_max_timer                        = $6AB
 	aopening_subtitle_timer                  = $6AC
 	achannel_instrument                      = $700
