@@ -59,7 +59,7 @@
 .INCLUDE "home/adc_sbc_1_common.asm"
 .INCBIN  "home/home_3_0_4_3.bin"
 .INCLUDE "home/wait_for_error_pressed.asm"
-.INCBIN  "home/home_3_0_4_4.bin"
+.INCLUDE "home/draw_stage_select_oam.asm"
 .INCLUDE "home/callasm_miscellaneous.asm"
 .INCLUDE "home/password.asm"
 .INCBIN  "home/home_3_0_5.bin"
