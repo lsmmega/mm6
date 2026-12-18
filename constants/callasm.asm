@@ -38,5 +38,6 @@
 	asm_load_object_set           = 6 | 1 << 6
 	asm_load_progress             = 7 | 1 << 6
 	asm_load_wily_castle_cutscene = 8 | 1 << 6
+	asm_load_x_castle_cutscene    = 9 | 1 << 6
 	asm_get_weapon                = 10 | 1 << 6
 	asm_load_password_palettes    = 12 | 1 << 6
