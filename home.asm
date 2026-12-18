@@ -67,6 +67,7 @@
 .INCLUDE "home/password_data.asm"
 .INCLUDE "home/wily_castle_cutscene.asm"
 .INCBIN  "home/home_3_0_7_1.bin"
+.INCLUDE "home/show_all_regular_clear_flash.asm"
 .INCLUDE "home/get_weapon.asm"
 .INCBIN  "home/home_3_0_8.bin"
 .INCLUDE "home/init_bank_data.asm"
