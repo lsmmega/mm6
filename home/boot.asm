@@ -61,7 +61,7 @@ _callasm_boot:
 @go_to_stage_select:
 	LDY #$02
 	JSR _clean_thread_flag
-	JSR $F05E ;stage_select
+	JSR _stage_select
 
 @go_to_stage:
 	JSR _init_stage_ram

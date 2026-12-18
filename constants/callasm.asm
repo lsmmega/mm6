@@ -31,6 +31,7 @@
 	asm_screen_set                = 0 | 0 << 6
 	asm_opening                   = 1 | 0 << 6
 	asm_check_game_over_password  = 2 | 0 << 6
+	asm_boss_show                 = 3 | 0 << 6
 	asm_move_screen               = 0 | 1 << 6
 	asm_object_set                = 1 | 1 << 6
 	asm_load_enemies              = 2 | 1 << 6
