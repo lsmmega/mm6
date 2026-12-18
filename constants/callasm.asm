@@ -1,5 +1,5 @@
 .ENUM
-	callasm_3eccb1
+	callasm_boot
 	callasm_tiles_update
 	callasm_3b90e2
 	callasm_3ed4bb

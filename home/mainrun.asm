@@ -6,7 +6,7 @@ _mainrun:
 	LDA #background_enable | sprite_enable
 	STA z:zppu_mask
 	CLI
-	thread_call callasm_3eccb1
+	thread_call callasm_boot
 	thread_call callasm_tiles_update
 
 _mainrun_loop:
