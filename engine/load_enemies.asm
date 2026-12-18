@@ -1,4 +1,4 @@
-_load_enemies:
+_asm_load_enemies:
 	LDA objects_set_count, Y
 	STA z:z00
 	LDA objects_set_lo_pointer, Y
