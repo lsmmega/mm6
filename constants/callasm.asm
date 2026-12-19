@@ -41,4 +41,5 @@
 	asm_load_wily_castle_cutscene = 8 | 1 << 6
 	asm_load_x_castle_cutscene    = 9 | 1 << 6
 	asm_get_weapon                = 10 | 1 << 6
+	asm_refill_weapon             = 11 | 1 << 6
 	asm_load_password_palettes    = 12 | 1 << 6

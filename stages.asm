@@ -775,5 +775,7 @@ objects_oil_ai:
 .INCBIN  "ai/objects_oil_ai.bin"
 
 objects_teleport_ai:
-.INCBIN  "ai/objects_teleport_ai.bin"
+.INCBIN  "ai/objects_teleport_ai_0.bin"
+.INCLUDE "engine/refill_weapon.asm"
+.INCBIN  "ai/objects_teleport_ai_1.bin"
 .INCLUDE "unused/unused_77fb6.asm"
