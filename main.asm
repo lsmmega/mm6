@@ -1,13 +1,25 @@
+	.FEATURE FORCE_RANGE
 .INCLUDE "gfx.asm"
 .INCLUDE "audio.asm"
 
+.INCLUDE "constants/button.asm"
+.INCLUDE "constants/callasm.asm"
 .INCLUDE "constants/flags.asm"
 .INCLUDE "constants/gfx.asm"
 .INCLUDE "constants/oam.asm"
 .INCLUDE "constants/objects.asm"
 .INCLUDE "constants/palettes.asm"
+.INCLUDE "constants/password.asm"
+.INCLUDE "constants/ppu_attributes.asm"
+.INCLUDE "constants/screen.asm"
+.INCLUDE "constants/stage.asm"
 .INCLUDE "constants/track.asm"
+.INCLUDE "constants/tsa.asm"
+.INCLUDE "macros/far.asm"
 .INCLUDE "macros/gfx.asm"
+.INCLUDE "macros/screen.asm"
+.INCLUDE "macros/stack.asm"
+.INCLUDE "macros/timer.asm"
 
 .SEGMENT "BANK28"
 .INCBIN  "stages/palettes_40_0.bin"
@@ -23,6 +35,7 @@
 .INCLUDE "palettes/palettes_set_1.asm"
 .INCLUDE "stages/unused/unused_6f89f.asm"
 
+.INCLUDE "miscellaneous.asm"
 .INCLUDE "sprites.asm"
 .INCLUDE "stages.asm"
 .INCLUDE "home.asm"

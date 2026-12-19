@@ -1,7 +1,4 @@
-	.FEATURE FORCE_RANGE
 .SEGMENT "BANK26"
-.INCLUDE "constants/tsa.asm"
-.INCLUDE "constants/ppu_attributes.asm"
 .INCLUDE "stages/x1/x1_mapset.asm"
 .INCLUDE "stages/x2/x2_mapset.asm"
 .INCLUDE "stages/x3/x3_mapset.asm"

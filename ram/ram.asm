@@ -88,6 +88,7 @@
 	zoam_attributes                              = $8D
 	zcurrent_objects_index_handle                = $8F
 	zobjects_stack_temp                          = $90
+	zscreen_set_pointer                          = $92
 	zobjects_toward                              = $99
 	za_button_flag                               = $9A
 	zcharge_shot_timer                           = $9B
@@ -217,9 +218,11 @@
 	ascreen_ycoord_offset                    = $69C
 	ascreen_xcoord_offset                    = $69D
 	alast_screen_palette_index               = $69E
+	adraw_tiles_track_queue_flags            = $69F
 	apalette_bank_select                     = $6A0
 	ae_tank                                  = $6A1
 	aweapon_menu_cursor                      = $6A2
+	adraw_tiles_track_queue                  = $6A6
 	acurrent_screen_xcoord                   = $6A7
 	acurrent_screen                          = $6A8
 	arefighting_xcoord                       = $6A9

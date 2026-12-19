@@ -1,7 +1,6 @@
 rom_obj := \
 	header.o \
-	main.o \
-	miscellaneous.o
+	main.o
 
 cfg := \
 	mm6.cfg
@@ -46,6 +45,7 @@ miscellaneous := \
 	macros/* \
 	data/boss_show/* \
 	screen/* \
+	engine/* \
 	unused/*
 
 sprites := \
@@ -150,12 +150,9 @@ mm6: mm6.nes
 header.o: $(header)
 	ca65 header.asm
 
-main.o: $(audio) $(gfx) $(home)
+main.o: $(audio) $(gfx) $(home) $(miscellaneous) $(sprites) $(stages)
 	bmp2nes $(_gfx)
 	ca65 main.asm
-
-miscellaneous.o: $(miscellaneous)
-	ca65 miscellaneous.asm
 
 clean:
 	$(RM) $(rom_obj) \
