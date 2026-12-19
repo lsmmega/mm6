@@ -38,6 +38,8 @@
 .INCBIN  "home/home_3_0_3_1_0_1.bin"
 .INCLUDE "home/init_stage.asm"
 .INCBIN  "home/home_3_0_3_1_0_2.bin"
+.INCLUDE "home/set_fade_palette.asm"
+.INCBIN  "home/home_3_0_3_1_0_3.bin"
 .INCLUDE "home/init_stage_data.asm"
 .INCBIN  "home/home_3_0_3_1_1.bin"
 .INCLUDE "home/draw_sprites.asm"
