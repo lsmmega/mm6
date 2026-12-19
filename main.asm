@@ -8,6 +8,7 @@
 .INCLUDE "constants/gfx.asm"
 .INCLUDE "constants/oam.asm"
 .INCLUDE "constants/objects.asm"
+.INCLUDE "constants/opening.asm"
 .INCLUDE "constants/palettes.asm"
 .INCLUDE "constants/password.asm"
 .INCLUDE "constants/ppu_attributes.asm"

@@ -21,7 +21,7 @@
 	callasm_3b9114
 	callasm_3b91c6
 	callasm_3b8bca
-	callasm_3dbeb9
+	callasm_opening_specific_fade_out
 	callasm_399f93
 	callasm_3bbceb
 	callasm_3b8c05

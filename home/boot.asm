@@ -21,7 +21,7 @@ _callasm_boot:
 @intro_loop:
 	callasm asm_opening
 	LDY #$02
-	JSR _clean_thread_flag
+	JSR _clear_thread_flag
 	JSR _title
 	LDA #$00
 	STA aobject_id
@@ -60,7 +60,7 @@ _callasm_boot:
 
 @go_to_stage_select:
 	LDY #$02
-	JSR _clean_thread_flag
+	JSR _clear_thread_flag
 	JSR _stage_select
 
 @go_to_stage:
@@ -88,7 +88,7 @@ _callasm_boot:
 	STY ascreen_xcoord_offset
 	STY z:zscreen_xcoord_high
 	LDY #$02
-	JSR _clean_thread_flag
+	JSR _clear_thread_flag
 	LDA z:zgame_status
 	CMP #$03
 	BNE @not_game_over

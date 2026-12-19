@@ -28,9 +28,9 @@ _init_stage:
 	LDA stage_start_gfx_queue_table, Y
 	STA astage_start_gfx_queue
 	LDY #$01
-	JSR _clean_thread_flag
+	JSR _clear_thread_flag
 	LDY #$02
-	JSR _clean_thread_flag
+	JSR _clear_thread_flag
 	LDA #$00
 	STA z:zppu_mask
 	STA PPU_MASK

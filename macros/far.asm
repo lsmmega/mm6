@@ -3,6 +3,11 @@
 	JSR _thread_call
 .ENDMACRO
 
+.MACRO thread_jmp b
+	LDX #b
+	JMP _thread_call
+.ENDMACRO
+
 .MACRO callasma b, c
 	LDA #c
 	JSR _jmp_function

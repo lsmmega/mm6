@@ -5,7 +5,11 @@
 .INCLUDE "data/boss_show/pointers.asm"
 .INCLUDE "engine/screen_set.asm"
 .INCLUDE "screen/screen_pointers.asm"
-.INCLUDE "screen/screen.asm"
+.INCLUDE "screen/screen_1.asm"
+.INCLUDE "unused/unused_79d2d.asm"
+
+.SEGMENT "BANK3D"
+.INCLUDE "screen/screen_2.asm"
 .INCLUDE "unused/unused_7bb3d.asm"
-.INCBIN  "screen/61_1.bin"
+.INCLUDE "engine/opening.asm"
 .INCLUDE "unused/unused_7bf5e.asm"

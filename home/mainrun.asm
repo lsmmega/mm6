@@ -82,13 +82,13 @@ _thread_call:
 	STA a:zthread_lower_bank, Y
 	RTS
 
-_clean_thread_call_flag:
+_clear_thread_call_flag:
 	LDY z:zthread_index
 	LDA #$00
 	STA a:zthread_flag, Y
 	JMP _mainrun_loop
 
-_clean_thread_flag:
+_clear_thread_flag:
 	LDA #$00
 	STA a:zthread_flag, Y
 	RTS
@@ -158,7 +158,7 @@ thread_call_stack_pointers_index_table:
 	.BYTE 2
 
 thread_call_hi_pointers:
-	.HIBYTES $CCB1
+	.HIBYTES _callasm_boot
 	.HIBYTES _callasm_tiles_update
 	.HIBYTES $90E2
 	.HIBYTES $D4BB
@@ -180,14 +180,14 @@ thread_call_hi_pointers:
 	.HIBYTES $9114
 	.HIBYTES $91C6
 	.HIBYTES $8BCA
-	.HIBYTES $BEB9
+	.HIBYTES _callasm_opening_specific_fade_out
 	.HIBYTES $9F93
 	.HIBYTES $BCEB
 	.HIBYTES $8C05
 	.HIBYTES $91AD
 
 thread_call_lo_pointers:
-	.LOBYTES $CCB1
+	.LOBYTES _callasm_boot
 	.LOBYTES _callasm_tiles_update
 	.LOBYTES $90E2
 	.LOBYTES $D4BB
@@ -209,14 +209,14 @@ thread_call_lo_pointers:
 	.LOBYTES $9114
 	.LOBYTES $91C6
 	.LOBYTES $8BCA
-	.LOBYTES $BEB9
+	.LOBYTES _callasm_opening_specific_fade_out
 	.LOBYTES $9F93
 	.LOBYTES $BCEB
 	.LOBYTES $8C05
 	.LOBYTES $91AD
 
 thread_call_bank_table:
-	.BYTE $3E
+	.BYTE <.BANK (_callasm_boot)
 	.BYTE <.BANK (_callasm_tiles_update)
 	.BYTE $3B
 	.BYTE $3E
@@ -238,7 +238,7 @@ thread_call_bank_table:
 	.BYTE $3B
 	.BYTE $3B
 	.BYTE $3B
-	.BYTE $3D
+	.BYTE <.BANK (_callasm_opening_specific_fade_out)
 	.BYTE $39
 	.BYTE $3B
 	.BYTE $3B

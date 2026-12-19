@@ -1,4 +1,4 @@
-_unknown_f254:
+_draw_opening_oam:
 	LDA #$60
 	BNE _draw_stage_select_oam_common
 
