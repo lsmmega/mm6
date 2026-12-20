@@ -89,3 +89,33 @@ boss_show_centaurman:
 	.BYTE "    ANCIENT CITY    ", -1 ;habitat
 	.BYTE "  ABILITY UNKNOWN  ", -1  ;ability
 	.BYTE " CENTAURMAN ", -1         ;name
+
+boss_show_draw_tiles_speed_parameter:
+	.BYTE 8 ;name
+	.BYTE 2 ;ability
+	.BYTE 2 ;habitat
+	.BYTE 2 ;energy
+	.BYTE 2 ;mobile
+	.BYTE 2 ;defence
+	.BYTE 2 ;attack
+	.BYTE 2 ;weight
+
+boss_show_draw_tiles_lo_ppu_address:
+	.LOBYTES $22AA ;name
+	.LOBYTES $22E6 ;ability
+	.LOBYTES $2126 ;habitat
+	.LOBYTES $20F1 ;energy
+	.LOBYTES $20EA ;mobile
+	.LOBYTES $20B9 ;defence
+	.LOBYTES $20AA ;attack
+	.LOBYTES $2079 ;weight
+
+boss_show_draw_tiles_hi_ppu_address:
+	.HIBYTES $22AA ;name
+	.HIBYTES $22E6 ;ability
+	.HIBYTES $2126 ;habitat
+	.HIBYTES $20F1 ;energy
+	.HIBYTES $20EA ;mobile
+	.HIBYTES $20B9 ;defence
+	.HIBYTES $20AA ;attack
+	.HIBYTES $2079 ;weight

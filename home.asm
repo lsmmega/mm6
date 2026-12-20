@@ -53,7 +53,7 @@
 .INCBIN  "home/home_3_0_4_2_0.bin"
 .INCLUDE "home/stage_select.asm"
 .INCLUDE "home/boss_show_anim_palette.asm"
-.INCBIN  "home/home_3_0_4_2_1.bin"
+.INCLUDE "home/boss_show_screen_set.asm"
 .INCLUDE "home/stage_select_move_offset.asm"
 .INCBIN  "home/home_3_0_4_3.bin"
 .INCLUDE "home/wait_for_error_pressed.asm"
