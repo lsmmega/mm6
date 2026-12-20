@@ -43,9 +43,9 @@ miscellaneous := \
 	constants/* \
 	constants/charmap/* \
 	macros/* \
+	engine/* \
 	data/boss_show/* \
 	screen/* \
-	engine/* \
 	unused/*
 
 sprites := \

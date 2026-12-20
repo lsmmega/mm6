@@ -1,5 +1,5 @@
 .SEGMENT "BANK3C"
-.INCBIN  "screen/60_0_0.bin"
+.INCLUDE "engine/callasm_1.asm"
 .INCLUDE "engine/check_game_over_password.asm"
 .INCLUDE "engine/boss_show.asm"
 .INCLUDE "data/boss_show/boss_show.asm"
