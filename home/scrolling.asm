@@ -99,7 +99,7 @@ _scrolling_vertical:
 	TAY
 	AND #%00000111
 	TAX
-	LDA destroy_block_anded_table, X
+	LDA bits_anded_table, X
 	STA z:z00
 	TYA
 	LSR
@@ -262,7 +262,7 @@ _scrolling_horizontal:
 	TAY
 	AND #%00000111
 	TAX
-	LDA destroy_block_anded_table, X
+	LDA bits_anded_table, X
 	STA z:z00
 	TYA
 	LSR

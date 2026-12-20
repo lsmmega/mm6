@@ -166,7 +166,7 @@ stage_track_queue_table:
 	.BYTE track_wily        ;wily3
 	.BYTE track_wily        ;wily4
 
-destroy_block_anded_table:
+bits_anded_table:
 	.BYTE 1 << 0
 	.BYTE 1 << 1
 	.BYTE 1 << 2

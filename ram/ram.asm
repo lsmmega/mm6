@@ -69,6 +69,7 @@
 	zdraw_vertical_process_1                     = $6C
 	zstage_tsa_bank                              = $6E
 	zstage_mapset_bank                           = $6F
+	zscroll_forward_reverse_flags                = $70
 	zscroll_direction                            = $71
 	zobjects_screen_start_pointer                = $74
 	zobjects_screen_pointer                      = $76
