@@ -163,10 +163,10 @@ thread_call_hi_pointers:
 	.HIBYTES $90E2
 	.HIBYTES $D4BB
 	.HIBYTES $90FC
-	.HIBYTES $F1B0
+	.HIBYTES _callasm_boss_show_anim_palette_1
 	.HIBYTES $9100
 	.HIBYTES $87B0
-	.HIBYTES $F1D1
+	.HIBYTES _callasm_boss_show_anim_palette_2
 	.HIBYTES $9104
 	.HIBYTES $9108
 	.HIBYTES $910C
@@ -192,10 +192,10 @@ thread_call_lo_pointers:
 	.LOBYTES $90E2
 	.LOBYTES $D4BB
 	.LOBYTES $90FC
-	.LOBYTES $F1B0
+	.LOBYTES _callasm_boss_show_anim_palette_1
 	.LOBYTES $9100
 	.LOBYTES $87B0
-	.LOBYTES $F1D1
+	.LOBYTES _callasm_boss_show_anim_palette_2
 	.LOBYTES $9104
 	.LOBYTES $9108
 	.LOBYTES $910C
@@ -221,10 +221,10 @@ thread_call_bank_table:
 	.BYTE $3B
 	.BYTE $3E
 	.BYTE $3B
-	.BYTE $3E
+	.BYTE <.BANK (_callasm_boss_show_anim_palette_1)
 	.BYTE $3B
 	.BYTE $39
-	.BYTE $3B
+	.BYTE $3B ;_callasm_boss_show_anim_palette_2
 	.BYTE $3B
 	.BYTE $3B
 	.BYTE $3B

@@ -161,6 +161,7 @@
 	abackground_palette_set                  = $380
 	aobject_id                               = $3A0
 	aobject_flag                             = $3B7
+	aobject_toward                           = $3CE
 	aobject_hp                               = $3E5
 	aobject_index                            = $3FC
 	aobject_hi_pointer                       = $413

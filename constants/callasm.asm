@@ -4,10 +4,10 @@
 	callasm_3b90e2
 	callasm_3ed4bb
 	callasm_3b90fc
-	callasm_3ef1b0
+	callasm_boss_show_anim_palette_1
 	callasm_3b9100
 	callasm_3987b0
-	callasm_3bf1d1
+	callasm_boss_show_anim_palette_2
 	callasm_3b9104
 	callasm_3b9108
 	callasm_3b910c
