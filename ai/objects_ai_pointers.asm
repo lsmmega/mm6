@@ -771,3 +771,7 @@ objects_ai_bank_pointers:
     .BYTE $39
     .BYTE $39
     .BYTE $39
+
+objects_frameset_bank_table:
+	.BYTE $20, $20, $20, $20, $20, $22, $22, $20
+	.BYTE $22, $24, $22, $24, $22, $22, $24, $24

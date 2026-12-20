@@ -80,7 +80,6 @@ stages := \
 	ai/* \
 	58/* \
 	engine/* \
-	sprites/* \
 	unused/*
 
 _gfx := \
