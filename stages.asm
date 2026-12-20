@@ -646,6 +646,7 @@ _function_pointer:
 .INCLUDE "engine/load_enemies.asm"
 .INCLUDE "stages/objects_set.asm"
 .INCBIN  "58/58_0_1.bin"
+.INCLUDE "engine/move_screen.asm"
 .INCLUDE "engine/object_set.asm"
 .INCBIN  "58/58_0_2.bin"
 .INCLUDE "ai/objects_ai_pointers.asm"
