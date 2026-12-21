@@ -90,6 +90,7 @@
 	zcurrent_objects_index_handle                = $8F
 	zobjects_stack_temp                          = $90
 	zscreen_set_pointer                          = $92
+	zmegaman_shoot_pose_flags                    = $98
 	zobjects_toward                              = $99
 	za_button_flag                               = $9A
 	zcharge_shot_timer                           = $9B
@@ -226,6 +227,7 @@
 	apalette_bank_select                     = $6A0
 	ae_tank                                  = $6A1
 	aweapon_menu_cursor                      = $6A2
+	agot_beat_plate_flags                    = $6A5
 	adraw_tiles_track_queue                  = $6A6
 	acurrent_screen_xcoord                   = $6A7
 	acurrent_screen                          = $6A8

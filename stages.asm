@@ -780,5 +780,6 @@ objects_teleport_ai:
 .INCBIN  "ai/objects_teleport_ai_0.bin"
 .INCLUDE "engine/load_progress_refill_weapon.asm"
 .INCBIN  "ai/objects_teleport_ai_1.bin"
+.INCLUDE "engine/get_weapon.asm"
 .INCLUDE "engine/load_password_palettes.asm"
 .INCLUDE "unused/unused_77fb6.asm"
