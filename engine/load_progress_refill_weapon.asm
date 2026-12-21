@@ -1,15 +1,20 @@
+_asm_load_progress:
+	LDA z:zcurrent_stage
+	CMP #$09
+	BCS _asm_not_refill_weapon
+
 _asm_refill_weapon:
 	LDY #$0B
 
 @loop:
-	LDA @ram_index_table, Y
+	LDA refill_weapon_ram_index_table, Y
 	TAX
 	LDA agame_progress, X
 	STA z:z00
-	LDA @clear_flags, Y
+	LDA refill_weapon_clear_flags, Y
 	AND z:z00
 	BEQ @not_clear
-	LDA @weapon_index_table, Y
+	LDA refill_weapon_weapon_index_table, Y
 	TAX
 	LDA #$1B
 	STA aweapon_energy, X
@@ -22,26 +27,26 @@ _asm_refill_weapon:
 	AND agame_progress + 2
 	AND agame_progress + 3
 	AND #%00000100
-	BEQ @no_beat
+	BEQ _asm_not_refill_weapon
 	LDA #$1B
 	STA aweapon_energy + $09
 
-@no_beat:
+_asm_not_refill_weapon:
 	RTS
 
-@ram_index_table:
+refill_weapon_ram_index_table:
 	.BYTE 0, 0, 0
 	.BYTE 1, 1, 1
 	.BYTE 2, 2, 2
 	.BYTE 3, 3, 3
 
-@clear_flags:
+refill_weapon_clear_flags:
 	.BYTE 1 << 0, 1 << 1, 1 << 2
 	.BYTE 1 << 0, 1 << 1, 1 << 2
 	.BYTE 1 << 0, 1 << 1, 1 << 2
 	.BYTE 1 << 0, 1 << 1, 1 << 2
 
-@weapon_index_table:
+refill_weapon_weapon_index_table:
 	.BYTE 3, 7, 7
 	.BYTE 2, 1, 1
 	.BYTE 4, 8, 8
