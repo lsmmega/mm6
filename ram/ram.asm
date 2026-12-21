@@ -189,6 +189,8 @@
 	airq_ycoord_speed_2                      = $5F6
 	airq_ycoord_speed_fraction_3             = $60D
 	airq_ycoord_speed_3                      = $624
+	adraw_route_track_queue_flags            = $63B
+	acurrent_draw_route_oam_index            = $63C
 	acurrent_boss                            = $63D
 	aboss_exist_flag                         = $642
 	anext_enemy_on_stage                     = $649

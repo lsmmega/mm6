@@ -182,7 +182,7 @@ thread_call_hi_pointers:
 	.HIBYTES $8BCA
 	.HIBYTES _callasm_opening_specific_fade_out
 	.HIBYTES $9F93
-	.HIBYTES $BCEB
+	.HIBYTES _callasm_wily_machine_6_phase_3_fade_in
 	.HIBYTES $8C05
 	.HIBYTES $91AD
 
@@ -211,7 +211,7 @@ thread_call_lo_pointers:
 	.LOBYTES $8BCA
 	.LOBYTES _callasm_opening_specific_fade_out
 	.LOBYTES $9F93
-	.LOBYTES $BCEB
+	.LOBYTES _callasm_wily_machine_6_phase_3_fade_in
 	.LOBYTES $8C05
 	.LOBYTES $91AD
 
@@ -240,6 +240,6 @@ thread_call_bank_table:
 	.BYTE $3B
 	.BYTE <.BANK (_callasm_opening_specific_fade_out)
 	.BYTE $39
-	.BYTE $3B
+	.BYTE <.BANK (_callasm_wily_machine_6_phase_3_fade_in)
 	.BYTE $3B
 	.BYTE $3B

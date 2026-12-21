@@ -23,7 +23,7 @@
 	callasm_3b8bca
 	callasm_opening_specific_fade_out
 	callasm_399f93
-	callasm_3bbceb
+	callasm_wily_machine_6_phase_3_fade_in
 	callasm_3b8c05
 	callasm_3b91ad
 .ENDENUM

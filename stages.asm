@@ -777,9 +777,11 @@ objects_oil_ai:
 .INCBIN  "ai/objects_oil_ai.bin"
 
 objects_teleport_ai:
-.INCBIN  "ai/objects_teleport_ai_0.bin"
+.INCBIN  "ai/objects_teleport_ai.bin"
 .INCLUDE "engine/load_progress_refill_weapon.asm"
-.INCBIN  "ai/objects_teleport_ai_1.bin"
+.INCLUDE "engine/load_wily_castle_cutscene.asm"
+.INCLUDE "engine/load_x_castle_cutscene.asm"
+.INCLUDE "ai/wily_machine_6_phase_3_fade_in.asm"
 .INCLUDE "engine/get_weapon.asm"
 .INCLUDE "engine/load_password_palettes.asm"
 .INCLUDE "unused/unused_77fb6.asm"
