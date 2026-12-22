@@ -54,6 +54,8 @@
 .INCBIN  "home/home_3_0_4_2_0.bin"
 .INCLUDE "home/set_object_parameter.asm"
 .INCBIN  "home/home_3_0_4_2_1.bin"
+.INCLUDE "home/check_distance_and_set_face.asm"
+.INCBIN  "home/home_3_0_4_2_2.bin"
 .INCLUDE "home/stage_select.asm"
 .INCLUDE "home/boss_show.asm"
 .INCLUDE "home/stage_select_move_offset.asm"
