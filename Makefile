@@ -78,7 +78,6 @@ stages := \
 	stages/x3/* \
 	stages/* \
 	ai/* \
-	58/* \
 	engine/* \
 	unused/*
 

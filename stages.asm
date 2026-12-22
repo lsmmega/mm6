@@ -640,9 +640,7 @@ objects_wily_machine_6_phase_3_ai:
 .INCLUDE "unused/unused_73fb0.asm"
 
 .SEGMENT "BANK3A"
-
-_function_pointer:
-.INCBIN  "58/58_0_0.bin"
+.INCLUDE "engine/callasm_2.asm"
 .INCLUDE "engine/load_enemies.asm"
 .INCLUDE "stages/objects_set.asm"
 .INCLUDE "engine/asm_function_43.asm"
