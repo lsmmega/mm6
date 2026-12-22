@@ -135,6 +135,10 @@
 	zrandom_2                                    = $E0
 	zrandom_3                                    = $E1
 	zrandom_4                                    = $E2
+	zobject_xcoord_speed_low                     = $EB
+	zobject_ycoord_speed_low                     = $EC
+	zobject_xcoord_speed_high                    = $ED
+	zobject_ycoord_speed_high                    = $EE
 	zdoor_ycoord                                 = $EF
 	zgame_status                                 = $F0
 	zadditional_nametable                        = $F1

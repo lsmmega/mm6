@@ -46,6 +46,7 @@
 .INCLUDE "home/run_objects_ai.asm"
 .INCLUDE "home/set_object_edge_flags.asm"
 .INCLUDE "home/specific_oam_coord.asm"
+.INCLUDE "home/object_moving.asm"
 .INCBIN  "home/home_3_0_4_0_1.bin"
 .INCLUDE "home/frameset.asm"
 .INCBIN  "home/home_3_0_4_1.bin"
