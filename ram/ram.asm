@@ -183,7 +183,7 @@
 	aobject_frameset_lo_pointer              = $53E
 	aobject_frameset_timer                   = $555
 	aobject_damege_by_weapon                 = $56C
-	aweapon_damage_set                       = $583
+	aobject_damage_set                       = $583
 	airq_ycoord_speed_fraction_1             = $5B1
 	airq_ycoord_speed_1                      = $5C8
 	airq_ycoord_speed_fraction_2             = $5DF

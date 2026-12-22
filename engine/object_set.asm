@@ -22,7 +22,7 @@ _asm_object_set:
 	STA airq_ycoord_speed_2, X
 	STA airq_ycoord_speed_fraction_3, X
 	STA airq_ycoord_speed_3, X
-	STA aweapon_damage_set, X
+	STA aobject_damage_set, X
 	STA aobject_damege_by_weapon, X
 	STA aobject_ycoord_high, X
 	RTS
