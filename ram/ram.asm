@@ -19,6 +19,7 @@
 .ENDENUM
 
 	zbankswitch_index                            = $11
+	zoam_gfx_queue_index_ram                     = $12
 	zfunction_a                                  = $15
 	zfunction_x                                  = $16
 	zbankswitch_a                                = $17
@@ -259,5 +260,6 @@
 	adraw_screen_tiles_1                     = $780
 	adraw_screen_tiles_2                     = $7B0
 	asprites_object_id_ram_index             = $7D9
+	aoam_gfx_queue                           = $7E8
 	agfx_queue                               = $7F0
 	agfx_queue_index                         = $7F8

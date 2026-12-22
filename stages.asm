@@ -648,7 +648,7 @@ _function_pointer:
 .INCBIN  "58/58_0_1.bin"
 .INCLUDE "engine/move_screen.asm"
 .INCLUDE "engine/object_set.asm"
-.INCBIN  "58/58_0_2.bin"
+.INCLUDE "engine/gfx_queue_on_screen.asm"
 .INCLUDE "ai/objects_ai_pointers.asm"
 .INCLUDE "stages/blizzardman/blizzardman_objects_set.asm"
 .INCLUDE "stages/windman/windman_objects_set.asm"

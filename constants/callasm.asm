@@ -35,7 +35,9 @@
 	asm_move_screen               = 0 | 1 << 6
 	asm_object_set                = 1 | 1 << 6
 	asm_load_enemies              = 2 | 1 << 6
+	asm_function_43               = 3 | 1 << 6
 	asm_gfx_queue_on_screen       = 4 | 1 << 6
+	asm_function_45               = 5 | 1 << 6
 	asm_load_object_set           = 6 | 1 << 6
 	asm_load_progress             = 7 | 1 << 6
 	asm_load_wily_castle_cutscene = 8 | 1 << 6
