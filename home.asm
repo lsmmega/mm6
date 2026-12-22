@@ -44,7 +44,7 @@
 .INCBIN  "home/home_3_0_3_1_1.bin"
 .INCLUDE "home/draw_sprites.asm"
 .INCLUDE "home/run_objects_ai.asm"
-.INCBIN  "home/home_3_0_4_0_0.bin"
+.INCLUDE "home/set_object_edge_flags.asm"
 .INCLUDE "home/specific_oam_coord.asm"
 .INCBIN  "home/home_3_0_4_0_1.bin"
 .INCLUDE "home/frameset.asm"
