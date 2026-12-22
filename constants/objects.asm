@@ -256,3 +256,21 @@
 	objects_fe
 	objects_ff
 .ENDENUM
+
+;flags
+	object_megaman_none_and_weapon_hit               = $00 << 4
+	object_megaman_damaged_and_weapon_damage_1       = $01 << 4
+	object_megaman_block_and_weapon_recoiled         = $02 << 4
+	object_megaman_damaged_and_weapon_shield         = $03 << 4
+	object_megaman_damaged_and_weapon_penetrate      = $04 << 4
+	object_megaman_block_and_weapon_none             = $05 << 4
+	object_megaman_damaged_and_weapon_recoiled       = $06 << 4
+	object_megaman_got_item_and_weapon_none          = $07 << 4
+	object_megaman_damaged_block_and_weapon_recoiled = $08 << 4
+	object_megaman_block_and_weapon_damage           = $09 << 4
+	object_megaman_none_and_weapon_damage            = $0A << 4
+	object_megaman_damaged_and_weapon_damage_2       = $0B << 4
+	object_megaman_damaged_and_weapon_undefined      = $0C << 4
+	object_megaman_damaged_and_weapon_none           = $0D << 4
+	object_megaman_damaged_and_weapon_damage_3       = $0E << 4
+	object_megaman_damaged_and_weapon_damage_4       = $0F << 4
