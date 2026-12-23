@@ -373,10 +373,9 @@ _objects_4b_ai:
 
 _objects_4c_ai:
 .INCBIN  "ai/objects_4C_ai.bin"
+.INCLUDE "ai/objects_au_au_ai.asm"
 
-_objects_au_au_ai:
-.INCBIN  "ai/objects_au_au_ai.bin"
-
+	.BYTE $C6, $36, $2C, $21, $02, $42 ;temp
 _objects_au_au_bullet_ai:
 .INCBIN  "ai/objects_au_au_bullet_ai.bin"
 
