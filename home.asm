@@ -54,7 +54,6 @@
 .INCLUDE "home/object_face_to_megaman.asm"
 .INCBIN  "home/home_3_0_4_2_0_0.bin"
 .INCLUDE "home/trajectory.asm"
-.INCBIN  "home/home_3_0_4_2_0_1.bin"
 .INCLUDE "home/check_damage.asm"
 .INCLUDE "home/set_object_parameter.asm"
 .INCBIN  "home/home_3_0_4_2_1_0.bin"
