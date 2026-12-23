@@ -1,4 +1,4 @@
-_run_trajectory:
+_run_trajectory_1:
 	STY z:z00
 	JSR _set_trajectory
 	LDY z:z00
@@ -6,6 +6,8 @@ _run_trajectory:
 	CMP #$04
 	BNE @run_regular
 	BEQ @all_run
+
+_run_trajectory_2:
 	STY z:z00
 	JSR _set_trajectory
 	LDY z:z00
