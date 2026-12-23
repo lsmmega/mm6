@@ -53,7 +53,7 @@
 .INCLUDE "home/check_object.asm"
 .INCLUDE "home/object_face_to_megaman.asm"
 .INCBIN  "home/home_3_0_4_2_0.bin"
-.INCLUDE "home/specific_weapon_ai.asm"
+.INCLUDE "home/check_damage.asm"
 .INCLUDE "home/set_object_parameter.asm"
 .INCBIN  "home/home_3_0_4_2_1_0.bin"
 .INCLUDE "home/check_distance.asm"
