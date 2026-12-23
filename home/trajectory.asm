@@ -4,8 +4,8 @@ _run_trajectory_1:
 	LDY z:z00
 	LDA aobject_toward, Y
 	CMP #$04
-	BNE @run_regular
-	BEQ @all_run
+	BNE _run_trajectory_regular
+	BEQ _run_trajectory_all
 
 _run_trajectory_2:
 	STY z:z00
@@ -13,9 +13,9 @@ _run_trajectory_2:
 	LDY z:z00
 	LDA aobject_toward, Y
 	CMP #$01
-	BNE @run_regular
+	BNE _run_trajectory_regular
 
-@all_run:
+_run_trajectory_all:
 	LDA z:z03
 	CLC
 	ADC aobject_ycoord_low, Y
@@ -35,7 +35,7 @@ _run_trajectory_2:
 	JSR _set_trajectory
 	LDY z:z00
 
-@run_regular:
+_run_trajectory_regular:
 	LDA z:z03
 	CLC
 	ADC aobject_ycoord_low, Y
