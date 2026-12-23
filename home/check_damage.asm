@@ -1,4 +1,4 @@
-_check_damage:
+_check_weapon_damage:
 	PHA
 	LDX z:zcurrent_objects_index_handle
 	LDA aobject_flag, X
