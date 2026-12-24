@@ -2,6 +2,8 @@ _object_moving:
 	LDA #$00
 	STA z:zobject_xcoord_speed_low
 	STA z:zobject_ycoord_speed_low
+
+_object_common:
 	LDX z:zcurrent_objects_index_handle
 	LDA z:zobject_xcoord_speed_low
 	CLC
