@@ -76,6 +76,8 @@
 .INCLUDE "home/show_all_regular_clear_flash.asm"
 .INCLUDE "home/get_weapon.asm"
 .INCBIN  "home/home_3_0_8.bin"
+.INCLUDE "home/set_objects_compare_distance_toward.asm"
+.INCBIN  "home/home_3_0_9.bin"
 .INCLUDE "home/init_bank_data.asm"
 .INCBIN  "home/home_3_1.bin"
 .INCLUDE "home/bittest.asm"
