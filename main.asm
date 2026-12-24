@@ -15,7 +15,6 @@
 .INCLUDE "constants/screen.asm"
 .INCLUDE "constants/stage.asm"
 .INCLUDE "constants/track.asm"
-.INCLUDE "constants/tsa.asm"
 .INCLUDE "macros/far.asm"
 .INCLUDE "macros/gfx.asm"
 .INCLUDE "macros/screen.asm"
