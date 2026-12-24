@@ -3,8 +3,10 @@ _object_moving:
 	STA z:zobject_xcoord_speed_low
 	STA z:zobject_ycoord_speed_low
 
-_object_common:
+_object_moving_without_reset_xycoord_speed_low:
 	LDX z:zcurrent_objects_index_handle
+
+_object_moving_without_index_handle:
 	LDA z:zobject_xcoord_speed_low
 	CLC
 	ADC aobject_xcoord_fraction, X
