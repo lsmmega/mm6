@@ -310,3 +310,38 @@ _tsa:
 ;3
 	.BYTE $00, $01, $02, $03, $04, $1D, $06, $07
 	.BYTE $08, $01, $0A, $0B, $0C, $1B, $0E, $0F
+
+_object_left_hit_block:
+	LDA #$00
+	STA z:zobject_ycoord_speed_high
+	LDA z:ztsa_xcoord_low
+	AND #%00001111
+	TAY
+	LDA object_hit_block_speed_table, Y
+	STA z:zobject_xcoord_speed_high
+	RTS
+
+_object_right_hit_block:
+	LDA #$00
+	STA z:zobject_ycoord_speed_high
+	LDA z:ztsa_xcoord_low
+	AND #%00001111
+	TAY
+	LDA object_hit_block_speed_table + 8, Y
+	STA z:zobject_xcoord_speed_high
+	RTS
+
+_object_hit_block_vertical:
+	LDA #$00
+	STA z:zobject_xcoord_speed_high
+	LDA z:ztsa_ycoord_low
+	AND #%00001111
+	TAY
+	LDA object_hit_block_speed_table, Y
+	STA z:zobject_ycoord_speed_high
+	RTS
+
+object_hit_block_speed_table:
+	.BYTE -1, -2, -3, -4, -5, -6, -7, -8
+	.BYTE +8, +7, +6, +5, +4, +3, +2, +1
+	.BYTE -1, -2, -3, -4, -5, -6, -7, -8
