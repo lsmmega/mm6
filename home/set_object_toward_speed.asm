@@ -1,9 +1,11 @@
 _unknown_set_object_toward_before_speed:
 	STA aobject_toward, X
+
+_set_object_toward_speed_without_index_handle:
 	JSR _set_object_toward_speed
 	JMP _object_moving_without_index_handle
 
-_set_object_toward_speed_with_tsa_collision:
+_set_object_toward_speed_without_gravity:
 	JSR _set_object_toward_speed
 	JMP _object_tsa_collision_without_gravity
 
