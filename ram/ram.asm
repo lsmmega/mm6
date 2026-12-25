@@ -20,6 +20,7 @@
 
 	zbankswitch_index                            = $11
 	zoam_gfx_queue_index_ram                     = $12
+	zcurrent_16x16_destroy_block_index           = $13
 	zfunction_a                                  = $15
 	zfunction_x                                  = $16
 	zbankswitch_a                                = $17

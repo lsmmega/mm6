@@ -34,7 +34,7 @@
 .INCLUDE "home/scrolling.asm"
 .INCBIN  "home/home_3_0_3_1_0_0_1.bin"
 .INCLUDE "home/coord_to_address.asm"
-.INCLUDE "home/draw_specific_16x16_tsa.asm"
+.INCLUDE "home/tsa.asm"
 .INCBIN  "home/home_3_0_3_1_0_1.bin"
 .INCLUDE "home/init_stage.asm"
 .INCBIN  "home/home_3_0_3_1_0_2.bin"
