@@ -8,15 +8,15 @@ _asm_load_wily_castle_cutscene:
 	LDA #$DA
 	STA arefighting_xcoord
 	JSR _load_palette
-	LDA #<load_wily_castle_cutscene_oam_table_1
+	LDA #<($2000 | load_wily_castle_cutscene_oam_table_1)
 	STA z:z0C
-	LDA #>load_wily_castle_cutscene_oam_table_1
+	LDA #>($2000 | load_wily_castle_cutscene_oam_table_1)
 	STA z:z0D
 	JSR _draw_opening_oam
 	JSR _draw_sprites
-	LDA #<load_wily_castle_cutscene_oam_table_2
+	LDA #<($2000 | load_wily_castle_cutscene_oam_table_2)
 	STA z:z0C
-	LDA #>load_wily_castle_cutscene_oam_table_2
+	LDA #>($2000 | load_wily_castle_cutscene_oam_table_2)
 	STA z:z0D
 	LDA #$20
 	STA z:z04
@@ -24,7 +24,7 @@ _asm_load_wily_castle_cutscene:
 	STA z:z05
 	LDA #$94
 	STA airq_ycoord_speed_fraction_2
-	JMP _asm_load_castle_cutscene_common
+	JMP $2000 | _asm_load_castle_cutscene_common
 
 load_wily_castle_cutscene_oam_table_1:
 	.BYTE $70, $3F, $AC

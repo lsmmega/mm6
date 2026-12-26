@@ -8,15 +8,15 @@ _asm_load_x_castle_cutscene:
 	LDA #$DB
 	STA arefighting_xcoord
 	JSR _load_palette
-	LDA #<load_x_castle_cutscene_oam_table_1
+	LDA #<($2000 | load_x_castle_cutscene_oam_table_1)
 	STA z:z0C
-	LDA #>load_x_castle_cutscene_oam_table_1
+	LDA #>($2000 | load_x_castle_cutscene_oam_table_1)
 	STA z:z0D
 	JSR _draw_opening_oam
 	JSR _draw_sprites
-	LDA #<load_x_castle_cutscene_oam_table_2
+	LDA #<($2000 | load_x_castle_cutscene_oam_table_2)
 	STA z:z0C
-	LDA #>load_x_castle_cutscene_oam_table_2
+	LDA #>($2000 | load_x_castle_cutscene_oam_table_2)
 	STA z:z0D
 	LDA #$10
 	STA z:z04
@@ -29,7 +29,7 @@ _asm_load_castle_cutscene_common:
 	JSR _all_fade_out
 	thread_timer 240
 	thread_timer 180
-	JSR _castle_scene_flash
+	JSR $2000 | _castle_scene_flash
 	LDA #$01
 	STA apalette_bank_select
 	LDA arefighting_xcoord
@@ -41,9 +41,9 @@ _asm_load_castle_cutscene_common:
 	LDA z:zcurrent_stage
 	ORA #$08
 	STA z:zcurrent_stage
-	JSR _load_current_route
+	JSR $2000 | _load_current_route
 	LDA #$3C
-	JSR _castle_scene_timer
+	JSR $2000 | _castle_scene_timer
 	LDA z:zcurrent_stage
 	AND #%00000011
 	STA z:z00
@@ -53,9 +53,9 @@ _asm_load_castle_cutscene_common:
 	TAX
 	LDY #$A5
 	JSR _frameset
-	JSR _start_drawing_route
+	JSR $2000 | _start_drawing_route
 	LDA #$78
-	JSR _castle_scene_timer
+	JSR $2000 | _castle_scene_timer
 	JSR _all_fade_in
 	RTS
 
@@ -81,7 +81,7 @@ _start_drawing_route:
 	SEC
 	SBC #$07
 	TAY
-	LDA draw_castle_length_table, Y
+	LDA $2000 | draw_castle_length_table, Y
 	STA z:z07
 	LDY z:z06
 	LDA #$01
@@ -92,21 +92,21 @@ _load_current_route:
 	LDA z:zcurrent_stage
 	AND #%00000100
 	TAY
-	LDA draw_castle_length_table, Y
+	LDA $2000 | draw_castle_length_table, Y
 	TAY
 	LDA #$00
 	STA adraw_route_track_queue_flags
 	LDA z:zcurrent_stage
 	AND #%00000111
 	TAX
-	LDA draw_castle_length_table, X
+	LDA $2000 | draw_castle_length_table, X
 	STA z:z07
 	LDX #$00
 
 _draw_route_common:
 	CPY z:z07
 	BEQ @done
-	LDA draw_castle_route_table, Y
+	LDA $2000 | draw_castle_route_table, Y
 	PHP
 	INY
 	STY z:z06
@@ -114,9 +114,9 @@ _draw_route_common:
 	TAY
 	PLP
 	BMI @start
-	LDA draw_castle_oam_tiles, Y
+	LDA $2000 | draw_castle_oam_tiles, Y
 	STA aoam_tiles, X
-	LDA draw_castle_oam_attributes, Y
+	LDA $2000 | draw_castle_oam_attributes, Y
 	STA aoam_attributes, X
 	LDA z:z05
 	STA aoam_y, X
@@ -128,11 +128,11 @@ _draw_route_common:
 	INX
 
 @start:
-	LDA draw_castle_oam_xcoord_offset, Y
+	LDA $2000 | draw_castle_oam_xcoord_offset, Y
 	CLC
 	ADC z:z04
 	STA z:z04
-	LDA draw_castle_oam_ycoord_offset, Y
+	LDA $2000 | draw_castle_oam_ycoord_offset, Y
 	CLC
 	ADC z:z05
 	STA z:z05
@@ -140,7 +140,7 @@ _draw_route_common:
 	BEQ @not_drawing
 	track_queue track_route
 	LDA #$03
-	JSR _castle_scene_timer
+	JSR $2000 | _castle_scene_timer
 
 @not_drawing:
 	LDY z:z06
@@ -149,14 +149,14 @@ _draw_route_common:
 @done:
 	STX acurrent_draw_route_oam_index
 	STY z:z06
-	JSR _draw_castle_oam
+	JSR $2000 | _draw_castle_oam
 	RTS
 
 _castle_scene_timer:
 	STA airq_ycoord_speed_fraction_1
 
 @loop:
-	JSR _draw_castle_oam
+	JSR $2000 | _draw_castle_oam
 	JSR _thread_wait
 	DEC airq_ycoord_speed_fraction_1
 	BPL @loop

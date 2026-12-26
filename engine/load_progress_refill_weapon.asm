@@ -7,14 +7,14 @@ _asm_refill_weapon:
 	LDY #$0B
 
 @loop:
-	LDA refill_weapon_ram_index_table, Y
+	LDA $2000 | refill_weapon_ram_index_table, Y
 	TAX
 	LDA agame_progress, X
 	STA z:z00
-	LDA refill_weapon_clear_flags, Y
+	LDA $2000 | refill_weapon_clear_flags, Y
 	AND z:z00
 	BEQ @not_clear
-	LDA refill_weapon_weapon_index_table, Y
+	LDA $2000 | refill_weapon_weapon_index_table, Y
 	TAX
 	LDA #$1B
 	STA aweapon_energy, X

@@ -711,24 +711,18 @@ _objects_metonger_z_bullet_ai:
 
 _objects_wily_machine_6_bullet_to_megaman_ai:
 .INCBIN  "ai/objects_wily_machine_6_bullet_to_megaman_ai.bin"
+.INCLUDE "ai/objects_small_life_capsule_ai.asm"
+.INCLUDE "engine/item_tsa_collision.asm"
+.INCLUDE "ai/objects_e_tank_ai.asm"
+.INCLUDE "ai/objects_large_life_capsule_ai.asm"
+.INCLUDE "ai/objects_1up_ai.asm"
+.INCLUDE "ai/objects_small_weapon_capsule_ai.asm"
+.INCLUDE "ai/objects_large_weapon_capsule_ai.asm"
+.INCLUDE "engine/refilling.asm"
 
-_objects_small_life_capsule_ai:
-.INCBIN  "ai/objects_small_life_capsule_ai.bin"
-
-_objects_e_tank_ai:
-.INCBIN  "ai/objects_e_tank_ai.bin"
-
-_objects_large_life_capsule_ai:
-.INCBIN  "ai/objects_large_life_capsule_ai.bin"
-
-_objects_1up_ai:
-.INCBIN  "ai/objects_1up_ai.bin"
-
-_objects_small_weapon_capsule_ai:
-.INCBIN  "ai/objects_small_weapon_capsule_ai.bin"
-
-_objects_large_weapon_capsule_ai:
-.INCBIN  "ai/objects_large_weapon_capsule_ai.bin"
+	.BYTE $04, $14, $FC, $24, $24, $F4, $28, $E0 
+	.BYTE $08, $F0, $20, $E0, $05, $00, $00, $0B 
+	.BYTE $0E, $16 ;temp
 
 _objects_explosion_delayed_ai:
 .INCBIN  "ai/objects_explosion_delayed_ai.bin"

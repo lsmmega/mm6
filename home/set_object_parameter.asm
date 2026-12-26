@@ -6,6 +6,8 @@ _set_object_parameter:
 	PHA
 	LDA z:z0A
 	PHA
+
+_set_object_parameter_new_pointer:
 	LDA #$00
 	STA aobject_damege_by_weapon, X
 	LDY #$FD

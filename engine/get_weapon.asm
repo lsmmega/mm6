@@ -40,7 +40,7 @@ _asm_get_weapon:
 	JSR _draw_sprites
 	JSR _all_fade_out
 	LDA #$40
-	JSR _get_weapon_timer
+	JSR $2000 | _get_weapon_timer
 	callasmyx asm_object_set, objects_blizzardman, $09
 	LDY #$79
 	JSR _frameset
@@ -48,21 +48,21 @@ _asm_get_weapon:
 	JSR _specific_oam_coord
 	track_queue track_get_weapon_blast
 	LDA #$08
-	JSR _get_weapon_timer
+	JSR $2000 | _get_weapon_timer
 	LDA #$00
 	STA aobject_id + $09
 	LDY #$7A
 	LDX #$08
 	JSR _frameset
 	JSR _draw_sprites
-	JSR _get_weapon_flash_fade_out
+	JSR $2000 | _get_weapon_flash_fade_out
 	LDY z:zcurrent_stage
 	LDA current_stage_to_current_weapon, Y
 	STA acurrent_weapon
 	CLC
 	ADC #$F7
 	JSR _load_palette
-	JSR _get_weapon_flash_fade_in
+	JSR $2000 | _get_weapon_flash_fade_in
 
 @loop_1:
 	INC aobject_xcoord_low + $08
@@ -90,7 +90,7 @@ _asm_get_weapon:
 	LDA #$00
 	STA adraw_tiles_track_queue_flags
 	thread_timer 90
-	JSR _get_weapon_specific_fade_in
+	JSR $2000 | _get_weapon_specific_fade_in
 	callasma asm_screen_set, $47
 	LDA #$00
 	STA aobject_id + $08
@@ -123,7 +123,7 @@ _asm_get_weapon:
 	STA z:zjoy1_pressed_bits
 	JSR _run_objects_ai
 	JSR _draw_sprites
-	JSR _get_weapon_specific_fade_out
+	JSR $2000 | _get_weapon_specific_fade_out
 	thread_timer 10
 	LDA #$F0
 	STA airq_ycoord_speed_fraction_1 + $08
@@ -133,7 +133,7 @@ _asm_get_weapon:
 	LDA airq_ycoord_speed_fraction_1 + $08
 	CLC
 	LDX z:zcurrent_stage
-	ADC @megaman_shoot_invert_table, X
+	ADC $2000 | @megaman_shoot_invert_table, X
 	AND #%00111111
 	BNE @not_shoot
 	LDY #b_button
@@ -168,7 +168,7 @@ _get_weapon_flash_fade_in:
 	STA z:zfade_in_out_rate + 1
 
 @loop:
-	JSR _get_weapon_flash_fade_in_out
+	JSR $2000 | _get_weapon_flash_fade_in_out
 	LDA z:zfade_in_out_rate + 1
 	SEC
 	SBC #$10
@@ -184,7 +184,7 @@ _get_weapon_flash_fade_out:
 	STA z:zfade_in_out_rate + 1
 
 @loop:
-	JSR _get_weapon_flash_fade_in_out
+	JSR $2000 | _get_weapon_flash_fade_in_out
 	LDA z:zfade_in_out_rate + 1
 	CLC
 	ADC #$10

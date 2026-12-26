@@ -21,12 +21,12 @@ _function_pointer_2:
 	.LOBYTES _asm_gfx_queue_on_screen
 	.LOBYTES _asm_function_45
 	.LOBYTES _asm_load_object_set
-	.LOBYTES _asm_load_progress
-	.LOBYTES _asm_load_wily_castle_cutscene
-	.LOBYTES _asm_load_x_castle_cutscene
-	.LOBYTES _asm_get_weapon
-	.LOBYTES _asm_refill_weapon
-	.LOBYTES _asm_load_password_palettes
+	.LOBYTES $2000 | _asm_load_progress
+	.LOBYTES $2000 | _asm_load_wily_castle_cutscene
+	.LOBYTES $2000 | _asm_load_x_castle_cutscene
+	.LOBYTES $2000 | _asm_get_weapon
+	.LOBYTES $2000 | _asm_refill_weapon
+	.LOBYTES $2000 | _asm_load_password_palettes
 
 @hi_jumptable:
 	.HIBYTES _asm_move_screen
@@ -36,9 +36,9 @@ _function_pointer_2:
 	.HIBYTES _asm_gfx_queue_on_screen
 	.HIBYTES _asm_function_45
 	.HIBYTES _asm_load_object_set
-	.HIBYTES _asm_load_progress
-	.HIBYTES _asm_load_wily_castle_cutscene
-	.HIBYTES _asm_load_x_castle_cutscene
-	.HIBYTES _asm_get_weapon
-	.HIBYTES _asm_refill_weapon
-	.HIBYTES _asm_load_password_palettes
+	.HIBYTES $2000 | _asm_load_progress
+	.HIBYTES $2000 | _asm_load_wily_castle_cutscene
+	.HIBYTES $2000 | _asm_load_x_castle_cutscene
+	.HIBYTES $2000 | _asm_get_weapon
+	.HIBYTES $2000 | _asm_refill_weapon
+	.HIBYTES $2000 | _asm_load_password_palettes
