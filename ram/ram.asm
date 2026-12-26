@@ -100,6 +100,7 @@
 	zjet_restore_measure                         = $9D
 	zmegaman_xcoord_low                          = $9F
 	zpower_measure                               = $A5
+	zlast_hit_tsa                                = $A7
 	z1up                                         = $A9
 	zcurrent_megaman_palette_index               = $AE
 	zaudio_queue                                 = $B0

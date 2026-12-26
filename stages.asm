@@ -253,18 +253,12 @@ _objects_metall_ai:
 
 _objects_1a_ai:
 .INCBIN  "ai/objects_1A_ai.bin"
+.INCLUDE "ai/objects_count_bomb_left_ai.asm"
+.INCLUDE "ai/objects_count_bomb_right_ai.asm"
+.INCLUDE "ai/objects_count_bomb_down_ai.asm"
+.INCLUDE "ai/objects_count_bomb_up_ai.asm"
 
-_objects_count_bomb_left_ai:
-.INCBIN  "ai/objects_count_bomb_left_ai.bin"
-
-_objects_count_bomb_right_ai:
-.INCBIN  "ai/objects_count_bomb_right_ai.bin"
-
-_objects_count_bomb_down_ai:
-.INCBIN  "ai/objects_count_bomb_down_ai.bin"
-
-_objects_count_bomb_up_ai:
-.INCBIN  "ai/objects_count_bomb_up_ai.bin"
+	.BYTE $63, $16, $0F, $05, $02, $14 ;temp
 
 _objects_cannopeller_ai:
 .INCBIN  "ai/objects_cannopeller_ai.bin"
