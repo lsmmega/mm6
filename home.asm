@@ -60,6 +60,7 @@
 .INCLUDE "home/object_tsa_collision.asm"
 .INCBIN  "home/home_3_0_4_2_1_0_0_1.bin"
 .INCLUDE "home/run_objects_compare_distance_toward.asm"
+.INCLUDE "home/set_item_got.asm"
 .INCBIN  "home/home_3_0_4_2_1_0_1.bin"
 .INCLUDE "home/check_distance.asm"
 .INCBIN  "home/home_3_0_4_2_1_1.bin"
