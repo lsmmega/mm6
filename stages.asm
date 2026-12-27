@@ -229,9 +229,9 @@ _objects_squidon_ice_ai:
 
 _objects_enemies_killed_ai:
 .INCBIN  "ai/objects_enemies_killed_ai.bin"
+.INCLUDE "ai/objects_teck_ai.asm"
 
-_objects_teck_ai:
-.INCBIN  "ai/objects_teck_ai.bin"
+	.BYTE $C2, $00, $01, $01, $00, $42 ;temp
 
 _objects_bullet_ai:
 .INCBIN  "ai/objects_bullet_ai.bin"
