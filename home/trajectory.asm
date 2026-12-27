@@ -31,6 +31,8 @@ _run_trajectory_all:
 	SBC z:z02
 	STA aobject_xcoord_high, X
 	RTS
+
+_run_trajectory_with_objects:
 	STY z:z00
 	JSR _set_trajectory
 	LDY z:z00

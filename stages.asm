@@ -280,12 +280,10 @@ _objects_block_destroyed_ai:
 
 _objects_explosion_ai:
 .INCBIN  "ai/objects_explosion_ai.bin"
+.INCLUDE "ai/objects_propeller_eye_ai.asm"
+.INCLUDE "ai/objects_propeller_eye_propeller_ai.asm"
 
-_objects_propeller_eye_ai:
-.INCBIN  "ai/objects_propeller_eye_ai.bin"
-
-_objects_propeller_eye_propeller_ai:
-.INCBIN  "ai/objects_propeller_eye_propeller_ai.bin"
+	.BYTE $BC, $2D, $27, $10, $05, $14 ;temp
 
 _objects_pandeeta_ai:
 .INCBIN  "ai/objects_pandeeta_ai.bin"
