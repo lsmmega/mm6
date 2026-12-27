@@ -10,6 +10,6 @@ _switch_toward:
 	EOR #%00001000
 	STA aobject_toward, X
 	LDA aobject_flag, X
-	EOR #~objects_horizontal_reverse
+	EOR #objects_horizontal_reverse
 	STA aobject_flag, X
 	RTS
