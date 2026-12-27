@@ -110,3 +110,35 @@ _run_with_gravity:
 	STA airq_ycoord_speed_2, X
 	STA z:zobject_ycoord_speed_high
 	RTS
+
+_check_object_hit:
+	LDA aobject_ycoord_low, X
+	STA z:z02
+	LDA aobject_ycoord_high, X
+	STA z:z03
+	LDA aobject_xcoord_low, X
+	STA z:z00
+	LDA aobject_xcoord_high, X
+	STA z:z01
+	LDY #$15
+
+_check_object_hit_loop:
+	LDA aobject_id, Y
+	BEQ _object_no_hit_object
+	LDA aobject_collision_index, X
+	STA z:z08
+	LDA aobject_collision_index, Y
+	STA z:z0A
+	JSR _object_hit_to_object
+	LDA z:zbankswitch_index
+	BEQ _object_no_hit_object
+	LDA aobject_damage_set, Y
+	SEC
+	RTS
+
+_object_no_hit_object:
+	DEY
+	CPY #$07
+	BNE _check_object_hit_loop
+	CLC
+	RTS
