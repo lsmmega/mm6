@@ -265,9 +265,8 @@ _objects_cannopeller_ai:
 
 _objects_cannopeller_bullet_ai:
 .INCBIN  "ai/objects_cannopeller_bullet_ai.bin"
-
-_objects_curlinger_ai:
-.INCBIN  "ai/objects_curlinger_ai.bin"
+.INCLUDE "ai/objects_curlinger_ai.asm"
+.INCBIN  "ai/objects_unknown_60b2d_ai.bin"
 
 _objects_cannon_joe_right_ai:
 .INCBIN  "ai/objects_cannon_joe_right_ai.bin"
