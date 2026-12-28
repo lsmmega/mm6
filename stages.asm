@@ -270,14 +270,10 @@ _objects_explosion_ai:
 .INCBIN  "ai/objects_explosion_ai.bin"
 .INCLUDE "ai/objects_propeller_eye_ai.asm"
 .INCLUDE "ai/objects_propeller_eye_propeller_ai.asm"
+.INCLUDE "ai/objects_pandeeta_ai.asm"
+.INCLUDE "ai/objects_pandeeta_bullet_horizontal_ai.asm"
 
-	.BYTE $BC, $2D, $27, $10, $05, $14 ;temp
-
-_objects_pandeeta_ai:
-.INCBIN  "ai/objects_pandeeta_ai.bin"
-
-_objects_pandeeta_bullet_horizontal_ai:
-.INCBIN  "ai/objects_pandeeta_bullet_horizontal_ai.bin"
+	.BYTE $7E, $29, $13, $05, $02, $13 ;temp
 
 _objects_twin_roader_ai:
 .INCBIN  "ai/objects_twin_roader_ai.bin"
