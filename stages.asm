@@ -258,12 +258,10 @@ _objects_cannopeller_bullet_ai:
 .INCBIN  "ai/objects_cannopeller_bullet_ai.bin"
 .INCLUDE "ai/objects_curlinger_ai.asm"
 .INCBIN  "ai/objects_unknown_60b2d_ai.bin"
+.INCLUDE "ai/objects_cannon_joe_right_ai.asm"
+.INCLUDE "ai/objects_cannon_joe_left_ai.asm"
 
-_objects_cannon_joe_right_ai:
-.INCBIN  "ai/objects_cannon_joe_right_ai.bin"
-
-_objects_cannon_joe_left_ai:
-.INCBIN  "ai/objects_cannon_joe_left_ai.bin"
+	.BYTE $09, $00, $00, $10, $00, $00 ;temp
 
 _objects_block_destroyed_ai:
 .INCBIN  "ai/objects_block_destroyed_ai.bin"
