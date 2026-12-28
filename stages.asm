@@ -672,9 +672,8 @@ _objects_cyber_gabyoall_top_ai:
 
 _objects_choker_oh_ai:
 .INCBIN  "ai/objects_choker_oh_ai.bin"
-
-_objects_shield_attacker_gtr_ai:
-.INCBIN  "ai/objects_shield_attacker_gtr_ai.bin"
+.INCLUDE "ai/objects_shield_attacker_gtr_ai.asm"
+.INCBIN  "ai/objects_unknown_7677e_ai.bin"
 
 _objects_power_piston_stone_frag_ai:
 .INCBIN  "ai/objects_power_piston_stone_frag_ai.bin"
