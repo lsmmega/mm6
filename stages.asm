@@ -216,19 +216,10 @@ _objects_cd_ai:
 .INCLUDE "stages/specific_16x16_tsa_6.asm"
 
 .SEGMENT "BANK30"
-.INCBIN  "ai/48.bin"
-
-_objects_squidon_ai:
-.INCBIN  "ai/objects_squidon_ai.bin"
-
-_objects_squidon_missile_ai:
-.INCBIN  "ai/objects_squidon_missile_ai.bin"
-
-_objects_squidon_ice_ai:
-.INCBIN  "ai/objects_squidon_ice_ai.bin"
-
-_objects_enemies_killed_ai:
-.INCBIN  "ai/objects_enemies_killed_ai.bin"
+.INCLUDE "ai/objects_squidon_ai.asm"
+.INCLUDE "ai/objects_squidon_missile_ai.asm"
+.INCLUDE "ai/objects_squidon_ice_ai.asm"
+.INCLUDE "ai/objects_enemies_killed_ai.asm"
 .INCLUDE "ai/objects_teck_ai.asm"
 
 	.BYTE $C2, $00, $01, $01, $00, $42 ;temp

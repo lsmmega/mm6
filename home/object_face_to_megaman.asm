@@ -39,3 +39,19 @@ _set_object_toward:
 	ORA object_toward_table, Y
 	STA aobject_flag, X
 	RTS
+
+_squidon_missile_toward_frameset:
+	ASL
+	ASL
+	ASL
+	STA z:z00
+	LDA aobject_toward, X
+	AND #%00000111
+	ORA z:z00
+	TAY
+	LDA @toward_frameset_table, Y
+	TAY
+	JMP _frameset
+
+@toward_frameset_table:
+	.BYTE $49, $49, $4A, $4A, $4B, $4B, $4A, $4A
