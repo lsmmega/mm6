@@ -272,11 +272,9 @@ _objects_explosion_ai:
 .INCLUDE "ai/objects_propeller_eye_propeller_ai.asm"
 .INCLUDE "ai/objects_pandeeta_ai.asm"
 .INCLUDE "ai/objects_pandeeta_bullet_horizontal_ai.asm"
+.INCLUDE "ai/objects_twin_roader_ai.asm"
 
-	.BYTE $7E, $29, $13, $05, $02, $13 ;temp
-
-_objects_twin_roader_ai:
-.INCBIN  "ai/objects_twin_roader_ai.bin"
+	.BYTE $80, $28, $14, $05, $03, $13 ;temp
 
 _objects_fire_boy_ai:
 .INCBIN  "ai/objects_fire_boy_ai.bin"
