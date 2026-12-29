@@ -248,14 +248,8 @@ _objects_1a_ai:
 .INCLUDE "ai/objects_count_bomb_right_ai.asm"
 .INCLUDE "ai/objects_count_bomb_down_ai.asm"
 .INCLUDE "ai/objects_count_bomb_up_ai.asm"
-
-	.BYTE $63, $16, $0F, $05, $02, $14 ;temp
-
-_objects_cannopeller_ai:
-.INCBIN  "ai/objects_cannopeller_ai.bin"
-
-_objects_cannopeller_bullet_ai:
-.INCBIN  "ai/objects_cannopeller_bullet_ai.bin"
+.INCLUDE "ai/objects_cannopeller_ai.asm"
+.INCLUDE "ai/objects_cannopeller_bullet_ai.asm"
 .INCLUDE "ai/objects_curlinger_ai.asm"
 .INCBIN  "ai/objects_unknown_60b2d_ai.bin"
 .INCLUDE "ai/objects_cannon_joe_right_ai.asm"
