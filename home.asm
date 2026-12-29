@@ -61,7 +61,7 @@
 .INCLUDE "home/set_item_got.asm"
 .INCBIN  "home/home_3_0_4_2_1_0_1.bin"
 .INCLUDE "home/check_distance.asm"
-.INCBIN  "home/home_3_0_4_2_1_1.bin"
+.INCLUDE "home/object_speed_up_down.asm"
 .INCLUDE "home/check_distance_and_set_face.asm"
 .INCBIN  "home/home_3_0_4_2_2.bin"
 .INCLUDE "home/stage_select.asm"
