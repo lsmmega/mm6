@@ -343,9 +343,7 @@ _objects_tadahou_bullet_ai:
 
 _objects_propellor_platform_ai:
 .INCBIN  "ai/objects_propellor_platform_ai.bin"
-
-_objects_leaf_ai:
-.INCBIN  "ai/objects_leaf_ai.bin"
+.INCLUDE "ai/objects_leaf_ai.asm"
 .INCLUDE "ai/objects_power_slam_down_ai.asm"
 
 	.BYTE $10, $00, $30, $01, $00, $00 ;temp
