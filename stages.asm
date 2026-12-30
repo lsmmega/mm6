@@ -300,12 +300,8 @@ _objects_peat_egg_ai:
 
 _objects_peat_ai:
 .INCBIN  "ai/objects_peat_ai.bin"
-
-_objects_flip_platform_ai:
-.INCBIN  "ai/objects_flip_platform_ai.bin"
-
-_objects_flip_platform_object_ai:
-.INCBIN  "ai/objects_flip_platform_object_ai.bin"
+.INCLUDE "ai/objects_flip_platform_ai.asm"
+.INCLUDE "ai/objects_flip_platform_object_ai.asm"
 .INCLUDE "ai/objects_fan_down_ai.asm"
 .INCLUDE "ai/objects_fan_up_ai.asm"
 .INCLUDE "ai/objects_cyber_gabyoall_jet_ai.asm"
