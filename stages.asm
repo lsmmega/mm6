@@ -719,9 +719,7 @@ _objects_01_ai:
 
 _objects_oil_ai:
 .INCBIN  "ai/objects_oil_ai.bin"
-
-_objects_teleport_ai:
-.INCBIN  "ai/objects_teleport_ai.bin"
+.INCLUDE "ai/objects_teleport_ai.asm"
 .INCLUDE "engine/load_progress_refill_weapon.asm"
 .INCLUDE "engine/load_wily_castle_cutscene.asm"
 .INCLUDE "engine/load_x_castle_cutscene.asm"
