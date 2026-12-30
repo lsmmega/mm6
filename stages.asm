@@ -11,10 +11,9 @@
 .INCLUDE "stages/wily4/wily4_mapset.asm"
 
 .SEGMENT "BANK29"
-.INCBIN  "ai/41.bin"
+.INCLUDE "ai/objects_power_slam_ai.asm"
 
-_objects_power_slam_ai:
-.INCBIN  "ai/objects_power_slam_ai.bin"
+	.BYTE $0F, $4E, $30, $27, $00, $13 ;temp
 
 _objects_gabgyo_out_ai:
 .INCBIN  "ai/objects_gabgyo_out_ai.bin"
@@ -347,9 +346,9 @@ _objects_propellor_platform_ai:
 
 _objects_leaf_ai:
 .INCBIN  "ai/objects_leaf_ai.bin"
+.INCLUDE "ai/objects_power_slam_down_ai.asm"
 
-_objects_power_slam_down_ai:
-.INCBIN  "ai/objects_power_slam_down_ai.bin"
+	.BYTE $10, $00, $30, $01, $00, $00 ;temp
 
 _objects_yamato_gabgyo_water_ai:
 .INCBIN  "ai/objects_yamato_gabgyo_water_ai.bin"
