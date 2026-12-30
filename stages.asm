@@ -287,12 +287,10 @@ _objects_fire_telly_ai:
 
 _objects_fire_telly_ignite_ai:
 .INCBIN  "ai/objects_fire_telly_ignite_ai.bin"
+.INCLUDE "ai/objects_cyber_gabyoall_2_ai.asm"
+.INCLUDE "ai/objects_cyber_gabyoall_1_ai.asm"
 
-_objects_cyber_gabyoall_2_ai:
-.INCBIN  "ai/objects_cyber_gabyoall_2_ai.bin"
-
-_objects_cyber_gabyoall_1_ai:
-.INCBIN  "ai/objects_cyber_gabyoall_1_ai.bin"
+	.BYTE $B6, $2E, $25, $01, $02, $00 ;temp
 
 _objects_peat_generator_ai:
 .INCBIN  "ai/objects_peat_generator_ai.bin"
@@ -314,9 +312,9 @@ _objects_fan_down_ai:
 
 _objects_fan_up_ai:
 .INCBIN  "ai/objects_fan_up_ai.bin"
+.INCLUDE "ai/objects_cyber_gabyoall_jet_ai.asm"
 
-_objects_cyber_gabyoall_jet_ai:
-.INCBIN  "ai/objects_cyber_gabyoall_jet_ai.bin"
+	.BYTE $84, $2A, $28, $18, $02, $00 ;temp
 
 _objects_3b_ai:
 .INCBIN  "ai/objects_3B_ai.bin"
@@ -643,9 +641,9 @@ _objects_rounder_ii_ai:
 
 _objects_yaffu_ai:
 .INCBIN  "ai/objects_yaffu_ai.bin"
+.INCLUDE "ai/objects_cyber_gabyoall_top_ai.asm"
 
-_objects_cyber_gabyoall_top_ai:
-.INCBIN  "ai/objects_cyber_gabyoall_top_ai.bin"
+	.BYTE $57, $A4, $51, $00, $04, $14 ;temp
 
 _objects_choker_oh_ai:
 .INCBIN  "ai/objects_choker_oh_ai.bin"
