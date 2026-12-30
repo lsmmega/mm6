@@ -306,12 +306,8 @@ _objects_flip_platform_ai:
 
 _objects_flip_platform_object_ai:
 .INCBIN  "ai/objects_flip_platform_object_ai.bin"
-
-_objects_fan_down_ai:
-.INCBIN  "ai/objects_fan_down_ai.bin"
-
-_objects_fan_up_ai:
-.INCBIN  "ai/objects_fan_up_ai.bin"
+.INCLUDE "ai/objects_fan_down_ai.asm"
+.INCLUDE "ai/objects_fan_up_ai.asm"
 .INCLUDE "ai/objects_cyber_gabyoall_jet_ai.asm"
 
 	.BYTE $84, $2A, $28, $18, $02, $00 ;temp
