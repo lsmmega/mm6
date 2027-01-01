@@ -30,9 +30,9 @@ _objects_5c_ai:
 
 _objects_jet_buton_ai:
 .INCBIN  "ai/objects_jet_buton_ai.bin"
+.INCLUDE "ai/objects_eddie_ai.asm"
 
-_objects_eddie_ai:
-.INCBIN  "ai/objects_eddie_ai.bin"
+	.BYTE $1E, $66, $37, $33, $02, $34 ;temp
 
 _objects_tatebo_ai:
 .INCBIN  "ai/objects_tatebo_ai.bin"
