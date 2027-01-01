@@ -23,9 +23,7 @@ _objects_gabgyo_vertical_ai:
 
 _objects_5c_ai:
 .INCBIN  "ai/objects_5C_ai.bin"
-
-_objects_batabattan_ai:
-.INCBIN  "ai/objects_batabattan_ai.bin"
+.INCLUDE "ai/objects_batabattan_ai.asm"
 .INCLUDE "ai/objects_heli_buton_ai.asm"
 
 	.BYTE $1D, $E6, $35, $2A, $01, $13 ;temp
