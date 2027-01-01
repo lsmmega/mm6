@@ -25,11 +25,7 @@ _objects_5c_ai:
 .INCBIN  "ai/objects_5C_ai.bin"
 .INCLUDE "ai/objects_batabattan_ai.asm"
 .INCLUDE "ai/objects_heli_buton_ai.asm"
-
-	.BYTE $1D, $E6, $35, $2A, $01, $13 ;temp
-
-_objects_jet_buton_ai:
-.INCBIN  "ai/objects_jet_buton_ai.bin"
+.INCLUDE "ai/objects_jet_buton_ai.asm"
 .INCLUDE "ai/objects_eddie_ai.asm"
 
 	.BYTE $1E, $66, $37, $33, $02, $34 ;temp
