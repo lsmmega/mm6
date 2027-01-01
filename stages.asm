@@ -12,14 +12,10 @@
 
 .SEGMENT "BANK29"
 .INCLUDE "ai/objects_power_slam_ai.asm"
+.INCLUDE "ai/objects_gabgyo_out_ai.asm"
+.INCLUDE "ai/objects_gabgyo_vertical_ai.asm"
 
-	.BYTE $0F, $4E, $30, $27, $00, $13 ;temp
-
-_objects_gabgyo_out_ai:
-.INCBIN  "ai/objects_gabgyo_out_ai.bin"
-
-_objects_gabgyo_vertical_ai:
-.INCBIN  "ai/objects_gabgyo_vertical_ai.bin"
+	.BYTE $08, $4E, $41, $01, $00, $00 ;temp
 
 _objects_5c_ai:
 .INCBIN  "ai/objects_5C_ai.bin"
@@ -125,9 +121,9 @@ _objects_sru_21_p_ai:
 
 _objects_sru_21_p_frag_ai:
 .INCBIN  "ai/objects_sru_21_p_frag_ai.bin"
+.INCLUDE "ai/objects_gabgyo_horizontal_ai.asm"
 
-_objects_gabgyo_horizontal_ai:
-.INCBIN  "ai/objects_gabgyo_horizontal_ai.bin"
+	.BYTE $5E, $A5, $54, $64, $03, $14 ;temp
 
 _objects_shigaraky_ai:
 .INCBIN  "ai/objects_shigaraky_ai.bin"
@@ -335,11 +331,9 @@ _objects_propellor_platform_ai:
 .INCBIN  "ai/objects_propellor_platform_ai.bin"
 .INCLUDE "ai/objects_leaf_ai.asm"
 .INCLUDE "ai/objects_power_slam_down_ai.asm"
+.INCLUDE "ai/objects_yamato_gabgyo_water_ai.asm"
 
-	.BYTE $10, $00, $30, $01, $00, $00 ;temp
-
-_objects_yamato_gabgyo_water_ai:
-.INCBIN  "ai/objects_yamato_gabgyo_water_ai.bin"
+	.BYTE $77, $00, $5F, $62, $00, $70 ;temp
 
 _objects_energy_balancer_ai:
 .INCBIN  "ai/objects_energy_balancer_ai.bin"
