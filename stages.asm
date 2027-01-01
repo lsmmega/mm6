@@ -26,9 +26,9 @@ _objects_5c_ai:
 
 _objects_batabattan_ai:
 .INCBIN  "ai/objects_batabattan_ai.bin"
+.INCLUDE "ai/objects_heli_buton_ai.asm"
 
-_objects_heli_buton_ai:
-.INCBIN  "ai/objects_heli_buton_ai.bin"
+	.BYTE $1D, $E6, $35, $2A, $01, $13 ;temp
 
 _objects_jet_buton_ai:
 .INCBIN  "ai/objects_jet_buton_ai.bin"
