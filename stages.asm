@@ -330,14 +330,10 @@ _objects_4c_ai:
 .INCBIN  "ai/objects_4C_ai.bin"
 .INCLUDE "ai/objects_au_au_ai.asm"
 .INCLUDE "ai/objects_au_au_bullet_ai.asm"
+.INCLUDE "ai/objects_tadahou_ai.asm"
+.INCLUDE "ai/objects_tadahou_bullet_ai.asm"
 
-	.BYTE $07, $E6, $2E, $23, $02, $13 ;temp
-
-_objects_tadahou_ai:
-.INCBIN  "ai/objects_tadahou_ai.bin"
-
-_objects_tadahou_bullet_ai:
-.INCBIN  "ai/objects_tadahou_bullet_ai.bin"
+	.BYTE $0C, $D5, $2F, $24, $02, $90 ;temp
 
 _objects_propellor_platform_ai:
 .INCBIN  "ai/objects_propellor_platform_ai.bin"
