@@ -324,11 +324,7 @@ _objects_4c_ai:
 .INCLUDE "ai/objects_au_au_bullet_ai.asm"
 .INCLUDE "ai/objects_tadahou_ai.asm"
 .INCLUDE "ai/objects_tadahou_bullet_ai.asm"
-
-	.BYTE $0C, $D5, $2F, $24, $02, $90 ;temp
-
-_objects_propellor_platform_ai:
-.INCBIN  "ai/objects_propellor_platform_ai.bin"
+.INCLUDE "ai/objects_propellor_platform_ai.asm"
 .INCLUDE "ai/objects_leaf_ai.asm"
 .INCLUDE "ai/objects_power_slam_down_ai.asm"
 .INCLUDE "ai/objects_yamato_gabgyo_water_ai.asm"
